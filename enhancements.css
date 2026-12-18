@@ -1,0 +1,167 @@
+/* ==========================================================================
+   Portfolio UI & Motion Enhancements
+   ========================================================================== */
+
+/* Word reveal mask for split-word hero & display typography */
+.word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.word-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Navigation link animated underline & active state */
+.nav-link-enhanced {
+  position: relative;
+  padding-block: 4px;
+}
+
+.nav-link-enhanced::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link-enhanced:hover::after,
+.nav-link-enhanced.is-active::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+.nav-link-enhanced.is-active {
+  color: #000000 !important;
+}
+
+/* Header scroll elevation */
+.site-header {
+  transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* Card & Interactive Surface Refinements (transform + opacity + border only) */
+.bento-card {
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 0, 0, 0.14);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.08);
+}
+
+.bento-card .card-arrow {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bento-card:hover .card-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Skill row subtle hover */
+.skill-row {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+}
+
+.skill-row:hover {
+  transform: translateX(3px);
+}
+
+/* Prevent horizontal overflow from animations */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* ==========================================================================
+   KPI Telemetry Strip — Open Editorial Styling (Mapo Studio Inspired)
+   ========================================================================== */
+.kpi-item {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.kpi-item:hover {
+  transform: translateY(-2px);
+}
+
+.kpi-hover-bar {
+  transform: scaleX(0.14);
+  transform-origin: left center;
+  opacity: 0.25;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.35s ease;
+}
+
+.kpi-item:hover .kpi-hover-bar {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Watermelon UI Inspired KPI Cards — Corner Accents
+   ========================================================================== */
+.wm-corner {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: rgba(15, 23, 42, 0.22);
+  pointer-events: none;
+  transition: border-color 0.3s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.wm-tl { top: -1px; left: -1px; border-top: 2px solid; border-left: 2px solid; border-top-left-radius: 12px; }
+.wm-tr { top: -1px; right: -1px; border-top: 2px solid; border-right: 2px solid; border-top-right-radius: 12px; }
+.wm-bl { bottom: -1px; left: -1px; border-bottom: 2px solid; border-left: 2px solid; border-bottom-left-radius: 12px; }
+.wm-br { bottom: -1px; right: -1px; border-bottom: 2px solid; border-right: 2px solid; border-bottom-right-radius: 12px; }
+
+.wm-card:hover .wm-corner {
+  border-color: #4f46e5;
+}
+
+/* Reduced motion safeguards */
+@media (prefers-reduced-motion: reduce) {
+  .projects-gallery-viewport {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .project-slide {
+    scroll-snap-align: start;
+  }
+
+  .bento-card,
+  .nav-link-enhanced::after,
+  .skill-row,
+  .site-header {
+    transition: none !important;
+  }
+
+  .bento-card:hover {
+    transform: none !important;
+  }
+
+  .skill-row:hover {
+    transform: none !important;
+  }
+}

@@ -8,16 +8,15 @@
   <title>Rohan Kapoor — AI &amp; Machine Learning Engineer</title>
   <meta name="description"
     content="Portfolio of Rohan Kapoor, AI & Machine Learning Engineer specializing in agentic workflows, distributed microservices, and LLM benchmarking." />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com" rel="preconnect" />
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
     rel="stylesheet" />
   <link
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
     rel="stylesheet" />
+  <link rel="stylesheet" href="./vendor/lenis/lenis.css" />
+  <link rel="stylesheet" href="./fonts.css" />
+  <link rel="stylesheet" href="./enhancements.css" />
   <style>
     html {
       scroll-padding-top: 88px;
@@ -56,7 +55,7 @@
   </style>
   <script src="https://cdn.tailwindcss.com"></script>
   <script
-    id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "tertiary-container": "#1b1b1b", "surface-variant": "#e2e2e2", "border-subtle": "#f4f4f5", "inverse-surface": "#2f3131", "surface-tint": "#5e5e5e", "primary-container": "#1b1b1b", "on-secondary-fixed": "#1a1b22", "surface-container-low": "#f3f3f4", "on-error-container": "#93000a", "on-secondary-fixed-variant": "#46464e", "inverse-on-surface": "#f0f1f1", "outline": "#7e7576", "on-tertiary-fixed": "#1b1b1b", "inverse-primary": "#c6c6c6", "tertiary-fixed-dim": "#c6c6c6", "outline-variant": "#cfc4c5", "secondary": "#5d5e66", "on-tertiary-fixed-variant": "#474747", "on-tertiary-container": "#848484", "error": "#ba1a1a", "on-background": "#1a1c1c", "on-secondary-container": "#63646c", "surface-dim": "#dadada", "surface-bright": "#f9f9f9", "on-surface": "#1a1c1c", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "tertiary": "#000000", "secondary-fixed": "#e3e1ec", "tertiary-fixed": "#e2e2e2", "primary-fixed-dim": "#c6c6c6", "blob-cool": "#cbd5e1", "secondary-container": "#e3e1ec", "error-container": "#ffdad6", "on-primary-fixed-variant": "#474747", "primary-fixed": "#e2e2e2", "surface-translucent": "rgba(255, 255, 255, 0.75)", "on-surface-variant": "#4c4546", "on-primary-fixed": "#1b1b1b", "background": "#f9f9f9", "surface-container-highest": "#e2e2e2", "on-error": "#ffffff", "on-primary-container": "#848484", "surface-container": "#eeeeee", "on-primary": "#ffffff", "primary": "#000000", "on-tertiary": "#ffffff", "blob-warm": "#e5e7eb", "surface": "#f9f9f9", "surface-container-high": "#e8e8e8", "secondary-fixed-dim": "#c6c5cf" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "space-2xl": "4rem", "gutter": "1.5rem", "space-md": "1rem", "space-3xl": "6rem", "margin": "1.25rem", "space-xs": "0.25rem", "margin-desktop": "4rem", "space-sm": "0.5rem", "margin-tablet": "2.5rem", "gutter-desktop": "2.5rem", "space-xl": "2.5rem" }, "fontFamily": { "nav-link": ["Inter"], "lead-accent": ["Playfair Display"], "display-hero": ["Playfair Display"], "display-hero-mobile": ["Playfair Display"], "headline-card": ["Playfair Display"], "body-sm": ["Inter"], "headline-section": ["Playfair Display"], "headline-section-mobile": ["Playfair Display"], "eyebrow": ["Inter"], "tag-badge": ["Inter"], "display-footer": ["Playfair Display"], "body-md": ["Inter"], "display-footer-mobile": ["Playfair Display"] }, "fontSize": { "nav-link": ["10px", { "lineHeight": "14px", "letterSpacing": "0.28em", "fontWeight": "800" }], "lead-accent": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display-hero": ["88px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-hero-mobile": ["52px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-card": ["24px", { "lineHeight": "30px", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "500" }], "headline-section": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-section-mobile": ["26px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "eyebrow": ["10px", { "lineHeight": "14px", "letterSpacing": "0.38em", "fontWeight": "800" }], "tag-badge": ["11px", { "lineHeight": "16px", "letterSpacing": "0.14em", "fontWeight": "700" }], "display-footer": ["72px", { "lineHeight": "66px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "display-footer-mobile": ["42px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script>
+    id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "tertiary-container": "#1b1b1b", "surface-variant": "#e2e2e2", "border-subtle": "#f4f4f5", "inverse-surface": "#2f3131", "surface-tint": "#5e5e5e", "primary-container": "#1b1b1b", "on-secondary-fixed": "#1a1b22", "surface-container-low": "#f3f3f4", "on-error-container": "#93000a", "on-secondary-fixed-variant": "#46464e", "inverse-on-surface": "#f0f1f1", "outline": "#7e7576", "on-tertiary-fixed": "#1b1b1b", "inverse-primary": "#c6c6c6", "tertiary-fixed-dim": "#c6c6c6", "outline-variant": "#cfc4c5", "secondary": "#5d5e66", "on-tertiary-fixed-variant": "#474747", "on-tertiary-container": "#848484", "error": "#ba1a1a", "on-background": "#1a1c1c", "on-secondary-container": "#63646c", "surface-dim": "#dadada", "surface-bright": "#f9f9f9", "on-surface": "#1a1c1c", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "tertiary": "#000000", "secondary-fixed": "#e3e1ec", "tertiary-fixed": "#e2e2e2", "primary-fixed-dim": "#c6c6c6", "blob-cool": "#cbd5e1", "secondary-container": "#e3e1ec", "error-container": "#ffdad6", "on-primary-fixed-variant": "#474747", "primary-fixed": "#e2e2e2", "surface-translucent": "rgba(255, 255, 255, 0.75)", "on-surface-variant": "#4c4546", "on-primary-fixed": "#1b1b1b", "background": "#f9f9f9", "surface-container-highest": "#e2e2e2", "on-error": "#ffffff", "on-primary-container": "#848484", "surface-container": "#eeeeee", "on-primary": "#ffffff", "primary": "#000000", "on-tertiary": "#ffffff", "blob-warm": "#e5e7eb", "surface": "#f9f9f9", "surface-container-high": "#e8e8e8", "secondary-fixed-dim": "#c6c5cf" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-lg": "1.5rem", "space-2xl": "4rem", "gutter": "1.5rem", "space-md": "1rem", "space-3xl": "6rem", "margin": "1.25rem", "space-xs": "0.25rem", "margin-desktop": "4rem", "space-sm": "0.5rem", "margin-tablet": "2.5rem", "gutter-desktop": "2.5rem", "space-xl": "2.5rem" }, "fontFamily": { "sans": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "display": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "nav-link": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "lead-accent": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "display-hero": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "display-hero-mobile": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "headline-card": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "body-sm": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "headline-section": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "headline-section-mobile": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "eyebrow": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "tag-badge": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "display-footer": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "body-md": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""], "display-footer-mobile": ["\"Aeonik Light\"", "\"Aeonik Pro Light\""] }, "fontSize": { "nav-link": ["11px", { "lineHeight": "14px", "letterSpacing": "0.24em", "fontWeight": "700" }], "lead-accent": ["clamp(1.125rem, 1.5vw, 1.5rem)", { "lineHeight": "1.55", "fontWeight": "400" }], "display-hero": ["clamp(3rem, 6.2vw, 5.5rem)", { "lineHeight": "0.95", "letterSpacing": "-0.025em", "fontWeight": "700" }], "display-hero-mobile": ["clamp(2.5rem, 8vw, 3.25rem)", { "lineHeight": "0.98", "letterSpacing": "-0.025em", "fontWeight": "700" }], "headline-card": ["24px", { "lineHeight": "1.25", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["15px", { "lineHeight": "1.6", "fontWeight": "500" }], "headline-section": ["clamp(1.75rem, 3.2vw, 2.5rem)", { "lineHeight": "1.12", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-section-mobile": ["26px", { "lineHeight": "1.15", "letterSpacing": "-0.015em", "fontWeight": "700" }], "eyebrow": ["11px", { "lineHeight": "14px", "letterSpacing": "0.32em", "fontWeight": "700" }], "tag-badge": ["12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600" }], "display-footer": ["clamp(2.5rem, 5.2vw, 4.5rem)", { "lineHeight": "0.96", "letterSpacing": "-0.025em", "fontWeight": "700" }], "body-md": ["17px", { "lineHeight": "1.65", "fontWeight": "400" }], "display-footer-mobile": ["42px", { "lineHeight": "1.0", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script>
 </head>
 
 <body
@@ -79,18 +78,18 @@
       </a>
 
       <!-- Navigation Links -->
-      <nav class="hidden xl:flex items-center gap-7" data-active-classes="text-primary font-bold">
-        <a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
+      <nav class="hidden xl:flex items-center gap-6" data-active-classes="text-primary font-bold">
+        <a class="whitespace-nowrap font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
           data-path="experience" href="#experience">Experience</a>
-        <a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
+        <a class="whitespace-nowrap font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
           data-path="projects" href="#projects">Projects</a>
-        <a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
+        <a class="whitespace-nowrap font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
           data-path="stack-architecture" href="#stack-architecture">Stack &amp; Architecture</a>
-        <a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
+        <a class="whitespace-nowrap font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
           data-path="research-honors" href="#research-honors">Research &amp; Honors</a>
-        <a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
+        <a class="whitespace-nowrap font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
           data-path="credentials" href="#credentials">Credentials</a>
-        <a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
+        <a class="whitespace-nowrap font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-on-surface transition-colors"
           data-path="contact" href="#contact">Contact</a>
       </nav>
 
@@ -99,7 +98,7 @@
         <div
           class="hidden lg:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low border border-black/5">
           <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-          <span class="font-eyebrow text-[9px] uppercase tracking-widest text-on-surface-variant">Available for
+          <span class="font-eyebrow text-[11px] uppercase tracking-widest text-on-surface-variant">Available for
             Opportunities</span>
         </div>
         <a class="relative group overflow-hidden bg-primary text-on-primary font-nav-link text-nav-link uppercase px-5 py-2.5 rounded hover:scale-[1.02] transition-transform duration-200 flex items-center justify-center shadow-sm"
@@ -118,23 +117,21 @@
       <section
         class="relative w-full max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl lg:py-space-3xl overflow-hidden">
         <!-- Architectural Micro-Annotation Labels -->
-        <div class="flex flex-wrap items-center justify-between gap-4 mb-space-md">
-          <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full bg-surface-container-low shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
-            <span class="font-eyebrow text-eyebrow uppercase text-on-surface tracking-widest">STATUS: OPEN FOR ROLES
-              &amp; FELLOWSHIPS // MUMBAI, IN</span>
-          </div>
-          <div class="hidden sm:flex items-center gap-4 font-eyebrow text-[9px] uppercase tracking-widest text-outline">
-            <span class="px-2 py-1 bg-surface-container rounded">[ARCH: AGENTIC_RAG]</span>
-            <span class="px-2 py-1 bg-surface-container rounded">[SYSTEM: MICROSERVICES]</span>
-            <span class="px-2 py-1 bg-surface-container rounded">[LATENCY: OPTIMIZED]</span>
+        <div class="flex flex-wrap items-center justify-end gap-4 mb-space-md">
+          <div class="hidden sm:flex items-center gap-4 font-eyebrow text-[11px] uppercase tracking-widest text-outline">
+            <span class="px-3 py-1 bg-surface-container rounded-full border border-black/[0.05]">[ARCH:
+              AGENTIC_RAG]</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full border border-black/[0.05]">[SYSTEM:
+              MICROSERVICES]</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full border border-black/[0.05]">[LATENCY:
+              OPTIMIZED]</span>
           </div>
         </div>
         <!-- Editorial Hero Title -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end pb-space-2xl">
           <div class="lg:col-span-9 space-y-6">
             <h1
-              class="font-display-hero text-display-hero-mobile md:text-display-hero text-on-surface font-bold tracking-tight leading-[0.95] max-w-5xl">
+              class="font-display-hero text-display-hero-mobile md:text-display-hero text-on-surface font-bold tracking-tight leading-[1.08] py-1 max-w-5xl">
               Hey there, I'm Rohan.
             </h1>
             <p class="font-lead-accent text-[20px] md:text-[24px] text-on-surface-variant max-w-3xl leading-relaxed">
@@ -159,69 +156,126 @@
                 <span class="material-symbols-outlined text-[18px]">history_edu</span>
                 View Experience
               </span>
-              <span class="font-mono text-[9px]">3 ROLES</span>
+              <span class="font-mono text-[11px]">3 ROLES</span>
             </a>
           </div>
         </div>
-        <!-- Editorial Metrics Grid with Top Annotations -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-space-lg">
+        <!-- Open Editorial KPI Telemetry Strip (Mapo Studio Inspired) -->
+        <div id="kpi-board" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-space-lg pt-2">
+          <!-- KPI 01: Cumulative CGPA -->
           <div
-            class="p-5 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-            <div class="flex items-baseline justify-between mb-2">
-              <span class="font-display-hero text-headline-section font-bold text-on-surface">9.2</span>
-              <span
-                class="font-eyebrow text-[9px] uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-bold">[Cohort
-                Top 2%]</span>
+            class="kpi-card wm-card group relative bg-white/85 backdrop-blur-md border border-black/[0.07] rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:border-indigo-500/25 hover:shadow-lg hover:shadow-indigo-500/[0.06] flex flex-col justify-between">
+            <div class="wm-corner wm-tl"></div>
+            <div class="wm-corner wm-tr"></div>
+            <div class="wm-corner wm-bl"></div>
+            <div class="wm-corner wm-br"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-500/15 flex items-center justify-center text-indigo-600 transition-transform duration-300 group-hover:scale-110">
+                  <span class="material-symbols-outlined text-[20px]">school</span>
+                </div>
+                <span
+                  class="kpi-scramble inline-block font-eyebrow text-[11px] uppercase px-2.5 py-1 rounded-full bg-indigo-50/80 border border-indigo-500/15 text-indigo-700 font-bold tracking-widest"
+                  data-scramble="[Cohort Top 1%]">[Cohort Top 1%]</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-2">
+                <span
+                  class="kpi-number font-display-hero text-[44px] xl:text-[52px] leading-none font-bold tracking-tight text-on-surface tabular-nums"
+                  data-target="9" data-decimals="0" data-suffix="+">9+</span>
+                <span class="font-mono text-[14px] text-outline">/10</span>
+              </div>
             </div>
-            <p class="font-headline-card text-[15px] font-bold text-on-surface">Cumulative CGPA</p>
-            <p class="font-body-sm text-[12px] text-on-surface-variant mt-1">Across 4 Engineering Semesters at Atlas
-              SkillTech University</p>
-            <div class="w-full h-1 bg-surface-container mt-3 rounded-full overflow-hidden">
-              <div class="h-full bg-primary rounded-full" style="width: 92%"></div>
+            <div class="pt-3 border-t border-black/[0.05]">
+              <p class="font-headline-card text-[15px] font-bold text-on-surface">Cumulative CGPA</p>
+              <p class="font-body-sm text-[14px] text-on-surface-variant mt-1 leading-relaxed">Across 4 Engineering
+                Semesters at Atlas SkillTech University</p>
             </div>
           </div>
+
+          <!-- KPI 02: Engineering Internships -->
           <div
-            class="p-5 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-            <div class="flex items-baseline justify-between mb-2">
-              <span class="font-display-hero text-headline-section font-bold text-on-surface">3+</span>
-              <span
-                class="font-eyebrow text-[9px] uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-bold">[TCS
-                • SYPHA]</span>
+            class="kpi-card wm-card group relative bg-white/85 backdrop-blur-md border border-black/[0.07] rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:border-sky-500/25 hover:shadow-lg hover:shadow-sky-500/[0.06] flex flex-col justify-between">
+            <div class="wm-corner wm-tl"></div>
+            <div class="wm-corner wm-tr"></div>
+            <div class="wm-corner wm-bl"></div>
+            <div class="wm-corner wm-br"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="w-10 h-10 rounded-xl bg-sky-50 border border-sky-500/15 flex items-center justify-center text-sky-600 transition-transform duration-300 group-hover:scale-110">
+                  <span class="material-symbols-outlined text-[20px]">work_history</span>
+                </div>
+                <span
+                  class="kpi-scramble inline-block font-eyebrow text-[11px] uppercase px-2.5 py-1 rounded-full bg-sky-50/80 border border-sky-500/15 text-sky-700 font-bold tracking-widest"
+                  data-scramble="[TCS • SYPHA]">[TCS • SYPHA]</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-2">
+                <span
+                  class="kpi-number font-display-hero text-[44px] xl:text-[52px] leading-none font-bold tracking-tight text-on-surface tabular-nums"
+                  data-target="3" data-decimals="0" data-suffix="+">3+</span>
+              </div>
             </div>
-            <p class="font-headline-card text-[15px] font-bold text-on-surface">Engineering Internships</p>
-            <p class="font-body-sm text-[12px] text-on-surface-variant mt-1">Enterprise Agentic Platforms, LLM
-              Benchmarking &amp; Microservices</p>
-            <div class="w-full h-1 bg-surface-container mt-3 rounded-full overflow-hidden">
-              <div class="h-full bg-primary rounded-full" style="width: 85%"></div>
+            <div class="pt-3 border-t border-black/[0.05]">
+              <p class="font-headline-card text-[15px] font-bold text-on-surface">Engineering Internships</p>
+              <p class="font-body-sm text-[14px] text-on-surface-variant mt-1 leading-relaxed">Enterprise Agentic
+                Platforms, LLM Benchmarking &amp; Microservices</p>
             </div>
           </div>
+
+          <!-- KPI 03: AI & ML Deployments -->
           <div
-            class="p-5 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-            <div class="flex items-baseline justify-between mb-2">
-              <span class="font-display-hero text-headline-section font-bold text-on-surface">11+</span>
-              <span
-                class="font-eyebrow text-[9px] uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-bold">[PROD-READY]</span>
+            class="kpi-card wm-card group relative bg-white/85 backdrop-blur-md border border-black/[0.07] rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:border-violet-500/25 hover:shadow-lg hover:shadow-violet-500/[0.06] flex flex-col justify-between">
+            <div class="wm-corner wm-tl"></div>
+            <div class="wm-corner wm-tr"></div>
+            <div class="wm-corner wm-bl"></div>
+            <div class="wm-corner wm-br"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="w-10 h-10 rounded-xl bg-violet-50 border border-violet-500/15 flex items-center justify-center text-violet-600 transition-transform duration-300 group-hover:scale-110">
+                  <span class="material-symbols-outlined text-[20px]">deployed_code</span>
+                </div>
+                <span
+                  class="kpi-scramble inline-block font-eyebrow text-[11px] uppercase px-2.5 py-1 rounded-full bg-primary text-on-primary font-bold tracking-widest"
+                  data-scramble="[PROD-READY]">[PROD-READY]</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-2">
+                <span
+                  class="kpi-number font-display-hero text-[44px] xl:text-[52px] leading-none font-bold tracking-tight text-on-surface tabular-nums"
+                  data-target="11" data-decimals="0" data-suffix="+">11+</span>
+              </div>
             </div>
-            <p class="font-headline-card text-[15px] font-bold text-on-surface">AI &amp; ML Deployments</p>
-            <p class="font-body-sm text-[12px] text-on-surface-variant mt-1">Local RAG Agents, Simulators, Security
-              Auditors, and iOS Apps</p>
-            <div class="w-full h-1 bg-surface-container mt-3 rounded-full overflow-hidden">
-              <div class="h-full bg-primary rounded-full" style="width: 95%"></div>
+            <div class="pt-3 border-t border-black/[0.05]">
+              <p class="font-headline-card text-[15px] font-bold text-on-surface">AI &amp; ML Deployments</p>
+              <p class="font-body-sm text-[14px] text-on-surface-variant mt-1 leading-relaxed">Local RAG Agents,
+                Simulators, Security Auditors, and iOS Apps</p>
             </div>
           </div>
+
+          <!-- KPI 04: National Olympiad Medals -->
           <div
-            class="p-5 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
-            <div class="flex items-baseline justify-between mb-2">
-              <span class="font-display-hero text-headline-section font-bold text-on-surface">2x</span>
-              <span
-                class="font-eyebrow text-[9px] uppercase px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-bold">[NCO
-                GOLD]</span>
+            class="kpi-card wm-card group relative bg-white/85 backdrop-blur-md border border-black/[0.07] rounded-2xl p-6 transition-all duration-300 hover:bg-white hover:border-emerald-500/25 hover:shadow-lg hover:shadow-emerald-500/[0.06] flex flex-col justify-between">
+            <div class="wm-corner wm-tl"></div>
+            <div class="wm-corner wm-tr"></div>
+            <div class="wm-corner wm-bl"></div>
+            <div class="wm-corner wm-br"></div>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-500/15 flex items-center justify-center text-emerald-600 transition-transform duration-300 group-hover:scale-110">
+                  <span class="material-symbols-outlined text-[20px]">military_tech</span>
+                </div>
+                <span
+                  class="kpi-scramble inline-block font-eyebrow text-[11px] uppercase px-2.5 py-1 rounded-full bg-emerald-50/80 border border-emerald-500/15 text-emerald-700 font-bold tracking-widest"
+                  data-scramble="[NCO GOLD]">[NCO GOLD]</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-2">
+                <span
+                  class="kpi-number font-display-hero text-[44px] xl:text-[52px] leading-none font-bold tracking-tight text-on-surface tabular-nums"
+                  data-target="4" data-decimals="0" data-suffix="x">4x</span>
+              </div>
             </div>
-            <p class="font-headline-card text-[15px] font-bold text-on-surface">National Olympiad Medals</p>
-            <p class="font-body-sm text-[12px] text-on-surface-variant mt-1">Consecutive Gold Medals in Cyber &amp;
-              Silver in Science Olympiads</p>
-            <div class="w-full h-1 bg-surface-container mt-3 rounded-full overflow-hidden">
-              <div class="h-full bg-primary rounded-full" style="width: 100%"></div>
+            <div class="pt-3 border-t border-black/[0.05]">
+              <p class="font-headline-card text-[15px] font-bold text-on-surface">National Olympiad Medals</p>
+              <p class="font-body-sm text-[14px] text-on-surface-variant mt-1 leading-relaxed">Consecutive Gold Medals
+                in Cyber &amp; Silver in Science Olympiads</p>
             </div>
           </div>
         </div>
@@ -245,58 +299,64 @@
           </p>
         </div>
         <!-- Timeline Grid -->
-        <div class="space-y-6">
+        <div class="space-y-7">
           <!-- TCS Internship -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all group">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-              <div class="lg:col-span-4 space-y-2">
-                <div
-                  class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-surface-container text-on-surface font-eyebrow text-[9px] uppercase tracking-widest font-bold">
+            class="p-7 md:p-10 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all group">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-4 space-y-3">
+                <h3
+                  class="font-headline-card text-[24px] md:text-[28px] font-bold tracking-tight text-on-surface leading-tight">
                   Tata Consultancy Services (TCS)
-                </div>
-                <h3 class="font-headline-card text-headline-card text-on-surface">AI/ML Engineer Intern</h3>
-                <p class="font-mono text-[12px] text-on-surface-variant">July 2026 — September 2026 • Mumbai, IN</p>
+                </h3>
+                <p class="font-body-md text-[15px] font-semibold text-on-surface-variant">AI/ML Engineer Intern</p>
+                <p class="font-mono text-[14px] text-outline">July 2026 — September 2026 • Mumbai, IN</p>
                 <div
-                  class="inline-block mt-2 px-3 py-1 bg-primary text-on-primary rounded font-tag-badge text-[10px] tracking-wider uppercase">
+                  class="inline-block mt-1 px-3.5 py-1.5 bg-primary text-on-primary rounded-full font-tag-badge text-[12px] tracking-wider uppercase">
                   Enterprise Gemini Agents &amp; Quant Forecasting
                 </div>
               </div>
-              <div class="lg:col-span-8 space-y-4">
+              <div class="lg:col-span-8 space-y-5">
                 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
                   Spearheaded engineering of enterprise AI agents built atop the <strong class="text-on-surface">Gemini
                     Enterprise Agent platform</strong>, automating autonomous corporate company intelligence research,
                   programmatic email dispatch, live stock market telemetry analysis, and enterprise Excel/Teams calendar
                   coordination.
                 </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                  <div class="p-3.5 bg-surface-container-low rounded-lg">
-                    <span class="font-eyebrow text-[9px] uppercase text-outline block mb-1">Methodology &amp;
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                  <div class="p-5 bg-surface-container-low/75 border border-black/[0.05] rounded-2xl">
+                    <span
+                      class="inline-block font-eyebrow text-[11px] uppercase text-on-surface-variant px-2.5 py-1 rounded-full bg-surface-container-lowest border border-black/[0.05] mb-2.5">Methodology
+                      &amp;
                       Quant</span>
-                    <p class="font-body-sm text-[13px] text-on-surface">Applied XGBoost, LightGBM, and Monte Carlo
+                    <p class="font-body-sm text-[14.5px] text-on-surface leading-relaxed">Applied XGBoost, LightGBM, and
+                      Monte Carlo
                       Stochastic simulations with hyperparameter Bayesian tuning for workforce capacity planning.</p>
                   </div>
-                  <div class="p-3.5 bg-surface-container-low rounded-lg">
-                    <span class="font-eyebrow text-[9px] uppercase text-outline block mb-1">Architecture Impact</span>
-                    <p class="font-body-sm text-[13px] text-on-surface">Cut automated research turnaround by 74% and
+                  <div class="p-5 bg-surface-container-low/75 border border-black/[0.05] rounded-2xl">
+                    <span
+                      class="inline-block font-eyebrow text-[11px] uppercase text-on-surface-variant px-2.5 py-1 rounded-full bg-surface-container-lowest border border-black/[0.05] mb-2.5">Architecture
+                      Impact</span>
+                    <p class="font-body-sm text-[14.5px] text-on-surface leading-relaxed">Cut automated research
+                      turnaround by 74% and
                       integrated secure enterprise OAuth2 connectors for MS Teams and Gemini.</p>
                   </div>
                 </div>
-                <div class="flex flex-wrap gap-2 pt-2">
+                <div class="flex flex-wrap gap-2 pt-1">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Python</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Python</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Gemini
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Gemini
                     Enterprise</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">XGBoost</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">XGBoost</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">LightGBM</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">LightGBM</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Monte
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Monte
                     Carlo</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">MS
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">MS
                     Graph API</span>
                 </div>
               </div>
@@ -304,107 +364,117 @@
           </div>
           <!-- Sypha Internship -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all group">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-              <div class="lg:col-span-4 space-y-2">
-                <div
-                  class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-surface-container text-on-surface font-eyebrow text-[9px] uppercase tracking-widest font-bold">
+            class="p-7 md:p-10 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all group">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-4 space-y-3">
+                <h3
+                  class="font-headline-card text-[24px] md:text-[28px] font-bold tracking-tight text-on-surface leading-tight">
                   Sypha Software Labs
-                </div>
-                <h3 class="font-headline-card text-headline-card text-on-surface">Software Developer Intern</h3>
-                <p class="font-mono text-[12px] text-on-surface-variant">October 2025 — February 2026 • Remote</p>
+                </h3>
+                <p class="font-body-md text-[15px] font-semibold text-on-surface-variant">Software Developer Intern</p>
+                <p class="font-mono text-[14px] text-outline">October 2025 — February 2026 • Remote</p>
                 <div
-                  class="inline-block mt-2 px-3 py-1 bg-surface-container text-on-surface rounded font-tag-badge text-[10px] tracking-wider uppercase">
+                  class="inline-block mt-1 px-3.5 py-1.5 bg-primary text-on-primary rounded-full font-tag-badge text-[12px] tracking-wider uppercase">
                   VS Code Tooling &amp; LLM Benchmarking
                 </div>
               </div>
-              <div class="lg:col-span-8 space-y-4">
+              <div class="lg:col-span-8 space-y-5">
                 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
                   Engineered and maintained a high-performance <strong class="text-on-surface">VS Code AI
                     Extension</strong> connecting developers directly to local and cloud-hosted LLM endpoints.
                   Implemented token streaming architectures, syntax tree parsing, and contextual workspace indexing.
                 </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                  <div class="p-3.5 bg-surface-container-low rounded-lg">
-                    <span class="font-eyebrow text-[9px] uppercase text-outline block mb-1">Performance
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                  <div class="p-5 bg-surface-container-low/75 border border-black/[0.05] rounded-2xl">
+                    <span
+                      class="inline-block font-eyebrow text-[11px] uppercase text-on-surface-variant px-2.5 py-1 rounded-full bg-surface-container-lowest border border-black/[0.05] mb-2.5">Performance
                       Benchmarking</span>
-                    <p class="font-body-sm text-[13px] text-on-surface">Evaluated LLM latency, memory consumption, GPU
+                    <p class="font-body-sm text-[14.5px] text-on-surface leading-relaxed">Evaluated LLM latency, memory
+                      consumption, GPU
                       compute cost, and token efficiency matrices across Anthropic Claude, OpenAI, and Ollama.</p>
                   </div>
-                  <div class="p-3.5 bg-surface-container-low rounded-lg">
-                    <span class="font-eyebrow text-[9px] uppercase text-outline block mb-1">Production Strategy</span>
-                    <p class="font-body-sm text-[13px] text-on-surface">Authored technical recommendations adopted by
+                  <div class="p-5 bg-surface-container-low/75 border border-black/[0.05] rounded-2xl">
+                    <span
+                      class="inline-block font-eyebrow text-[11px] uppercase text-on-surface-variant px-2.5 py-1 rounded-full bg-surface-container-lowest border border-black/[0.05] mb-2.5">Production
+                      Strategy</span>
+                    <p class="font-body-sm text-[14.5px] text-on-surface leading-relaxed">Authored technical
+                      recommendations adopted by
                       senior leadership for routing lightweight queries to quantized local models to minimize API burn.
                     </p>
                   </div>
                 </div>
-                <div class="flex flex-wrap gap-2 pt-2">
+                <div class="flex flex-wrap gap-2 pt-1">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">TypeScript</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">TypeScript</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Python</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Python</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">VS
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">VS
                     Code API</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">LLM
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">LLM
                     Evaluation</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Node.js</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Node.js</span>
                 </div>
               </div>
             </div>
           </div>
           <!-- KOPSCO Systems Internship -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all group">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-              <div class="lg:col-span-4 space-y-2">
-                <div
-                  class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-surface-container text-on-surface font-eyebrow text-[9px] uppercase tracking-widest font-bold">
+            class="p-7 md:p-10 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all group">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-4 space-y-3">
+                <h3
+                  class="font-headline-card text-[24px] md:text-[28px] font-bold tracking-tight text-on-surface leading-tight">
                   KOPSCO Systems
-                </div>
-                <h3 class="font-headline-card text-headline-card text-on-surface">System Design Intern</h3>
-                <p class="font-mono text-[12px] text-on-surface-variant">June 2026 — July 2026 • Mumbai, IN</p>
+                </h3>
+                <p class="font-body-md text-[15px] font-semibold text-on-surface-variant">System Design Intern</p>
+                <p class="font-mono text-[14px] text-outline">June 2026 — July 2026 • Mumbai, IN</p>
                 <div
-                  class="inline-block mt-2 px-3 py-1 bg-surface-container text-on-surface rounded font-tag-badge text-[10px] tracking-wider uppercase">
+                  class="inline-block mt-1 px-3.5 py-1.5 bg-primary text-on-primary rounded-full font-tag-badge text-[12px] tracking-wider uppercase">
                   WebAuthn &amp; Distributed Systems
                 </div>
               </div>
-              <div class="lg:col-span-8 space-y-4">
+              <div class="lg:col-span-8 space-y-5">
                 <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
                   Drafted and implemented enterprise-grade microservices topology for high-volume order processing.
                   Spearheaded zero-trust authentication protocols leveraging <strong class="text-on-surface">Google
                     OAuth/OIDC, FIDO2 Passkeys, and WebAuthn</strong> standards for cryptographic client verification.
                 </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                  <div class="p-3.5 bg-surface-container-low rounded-lg">
-                    <span class="font-eyebrow text-[9px] uppercase text-outline block mb-1">Architecture &amp;
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                  <div class="p-5 bg-surface-container-low/75 border border-black/[0.05] rounded-2xl">
+                    <span
+                      class="inline-block font-eyebrow text-[11px] uppercase text-on-surface-variant px-2.5 py-1 rounded-full bg-surface-container-lowest border border-black/[0.05] mb-2.5">Architecture
+                      &amp;
                       Schema</span>
-                    <p class="font-body-sm text-[13px] text-on-surface">Modelled relational entity schemas in PostgreSQL
+                    <p class="font-body-sm text-[14.5px] text-on-surface leading-relaxed">Modelled relational entity
+                      schemas in PostgreSQL
                       and distributed messaging via Kafka to prevent double-billing across transaction states.</p>
                   </div>
-                  <div class="p-3.5 bg-surface-container-low rounded-lg">
-                    <span class="font-eyebrow text-[9px] uppercase text-outline block mb-1">Technical
+                  <div class="p-5 bg-surface-container-low/75 border border-black/[0.05] rounded-2xl">
+                    <span
+                      class="inline-block font-eyebrow text-[11px] uppercase text-on-surface-variant px-2.5 py-1 rounded-full bg-surface-container-lowest border border-black/[0.05] mb-2.5">Technical
                       Documentation</span>
-                    <p class="font-body-sm text-[13px] text-on-surface">Created complete architectural specifications,
+                    <p class="font-body-sm text-[14.5px] text-on-surface leading-relaxed">Created complete architectural
+                      specifications,
                       sequence diagrams, and microservice boundary maps in Draw.io.</p>
                   </div>
                 </div>
-                <div class="flex flex-wrap gap-2 pt-2">
+                <div class="flex flex-wrap gap-2 pt-1">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Microservices</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Microservices</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">WebAuthn
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">WebAuthn
                     / Passkeys</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">OAuth
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">OAuth
                     2.0 / OIDC</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">System
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">System
                     Architecture</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Kafka</span>
+                    class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Kafka</span>
                 </div>
               </div>
             </div>
@@ -412,9 +482,9 @@
         </div>
       </section>
       <!-- FEATURED PROJECTS (BENTO GRID WITH DEEP METRICS & VISUALS) -->
-      <section class="w-full max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-2xl"
+      <section class="w-full max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl min-h-[calc(100vh-84px)] flex flex-col justify-center relative z-20"
         id="projects">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-3 gap-3">
           <div>
             <div class="flex items-center gap-2 mb-2">
               <span class="w-2 h-2 rounded-full bg-primary"></span>
@@ -424,22 +494,32 @@
             <h2 class="font-headline-section text-headline-section text-on-surface font-bold">Featured Projects &amp;
               Research</h2>
           </div>
-          <div class="flex items-center gap-2 font-mono text-[12px] text-on-surface-variant">
-            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> 19 Systems &amp; Projects Documented
+          <div class="flex items-center gap-4 font-mono text-[14px] text-on-surface-variant">
+            <span id="projects-counter"
+              class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.06] font-bold text-on-surface tabular-nums">01
+              / 19</span>
+            <span class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> 19 Systems &amp; Projects Documented
+            </span>
           </div>
         </div>
-        <!-- Bento Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Gallery Scroll Progress Bar -->
+        <div class="w-full h-[2px] bg-black/[0.07] rounded-full overflow-hidden mb-5">
+          <div class="projects-progress-fill h-full w-full bg-primary origin-left scale-x-0"></div>
+        </div>
+        <!-- Horizontal Slide Gallery -->
+        <div class="projects-gallery-viewport overflow-hidden w-full">
+          <div class="projects-gallery-track flex flex-nowrap gap-6 items-start will-change-transform">
           <!-- Project 1: StreamLens (Large Featured Card) -->
           <div
-            class="lg:col-span-2 p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[88vw] sm:w-[520px] lg:w-[580px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <div class="flex items-center gap-2">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-01</span>
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-01</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-tag-badge text-[10px] uppercase text-on-surface">Vector
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-tag-badge text-[12px] uppercase text-on-surface">Vector
                     Embeddings</span>
                 </div>
                 <a class="p-2 rounded-full hover:bg-surface-container text-on-surface transition-colors"
@@ -449,27 +529,27 @@
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">StreamLens — Context-Aware Movie
                 Recommendation System</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Multi-modal recommendation engine that evaluates real-time situational contexts—current viewer mood,
                 temporal daylight state, social company composition, and personalized taste vectors—to synthesize
                 nuanced film suggestions with transparent reasoning rationale.
               </p>
               <!-- Architectural Diagram SVG -->
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6">
-                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[11px] mb-2">
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5">
+                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[12.5px] mb-2">
                   <span>CONTEXT VECTOR</span>
                   <span class="text-primary font-bold">COSINE SIMILARITY: 0.942</span>
                 </div>
-                <svg class="w-full h-16 text-primary" fill="none" viewbox="0 0 600 60"
-                  xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M0 45 C 50 45, 100 15, 150 25 C 200 35, 250 5, 300 10 C 350 15, 400 50, 450 30 C 500 10, 550 20, 600 15"
-                    fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
-                  <circle cx="150" cy="25" fill="currentColor" r="4"></circle>
-                  <circle cx="300" cy="10" fill="currentColor" r="4"></circle>
-                  <circle cx="450" cy="30" fill="currentColor" r="4"></circle>
-                </svg>
-                <div class="flex items-center justify-between font-mono text-[9px] text-outline mt-1">
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi1" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+      <path class="gi-part" d="M40 8 A32 32 0 0 1 72 40 L40 40 Z" fill="url(#gi1)"/>
+      <path class="gi-part" d="M40 8 A32 32 0 0 0 8 40 L40 40 Z" fill="url(#gi1)" fill-opacity="0.7"/>
+      <path class="gi-part" d="M8 40 A32 32 0 0 0 40 72 L40 40 Z" fill="url(#gi1)" fill-opacity="0.5"/>
+      <path class="gi-part" d="M72 40 A32 32 0 0 1 40 72 L40 40 Z" fill="url(#gi1)" fill-opacity="0.85"/>
+    </svg>
+                </div>
+                <div class="flex items-center justify-between font-mono text-[11px] text-outline mt-1">
                   <span>Time / Mood Tensor</span>
                   <span>Social Multiplier</span>
                   <span>Top-K Nearest Cluster</span>
@@ -478,33 +558,34 @@
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Recommendation
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Recommendation
                 Engines</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Python</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Python</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Pinecone</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Pinecone</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Scikit-Learn</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Scikit-Learn</span>
             </div>
           </div>
           <!-- Project 2: BuildWise (Assistant) -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-02</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-02</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">memory</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">BuildWise — PC Intelligence Engine
               </h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Hardware simulation engine calculating CPU-GPU bottlenecks, thermal throttling coefficients, and
                 predicting accurate gaming frame rates across 1080p, 1440p, and 4K resolutions before physical hardware
                 assembly.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6 space-y-2 font-mono text-[12px]">
+              <div
+                class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 space-y-2 font-mono text-[14px]">
                 <div class="flex justify-between text-on-surface">
                   <span>Bottleneck Ratio</span>
                   <span class="font-bold text-emerald-600">3.2% [Optimal]</span>
@@ -512,39 +593,49 @@
                 <div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
                   <div class="h-full bg-primary rounded-full" style="width: 96%"></div>
                 </div>
-                <div class="flex justify-between text-on-surface-variant text-[11px]">
+                <div class="flex justify-between text-on-surface-variant text-[12.5px]">
                   <span>Simulated 1440p Target</span>
                   <span>138 FPS (Avg)</span>
+                </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi2" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+      <rect class="gi-part" x="14" y="14" width="24" height="24" rx="8" fill="url(#gi2)"/>
+      <rect class="gi-part" x="42" y="14" width="24" height="24" rx="12" fill="url(#gi2)" fill-opacity="0.65"/>
+      <rect class="gi-part" x="14" y="42" width="24" height="24" rx="12" fill="url(#gi2)" fill-opacity="0.65"/>
+      <rect class="gi-part" x="42" y="42" width="24" height="24" rx="8" fill="url(#gi2)"/>
+    </svg>
                 </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">System
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">System
                 Simulation</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Python</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Python</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Performance
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Performance
                 Modeling</span>
             </div>
           </div>
           <!-- Project 3: AutoCalc (Freelance Automotive Engineering Project) -->
           <div
-            class="lg:col-span-2 p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[88vw] sm:w-[520px] lg:w-[580px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <div class="flex items-center gap-2 flex-wrap">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-03</span>
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-03</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-tag-badge text-[10px] uppercase text-on-surface">Automotive
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-tag-badge text-[12px] uppercase text-on-surface">Automotive
                     Engineering</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-wider text-on-surface-variant font-bold">Role:
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-wider text-on-surface-variant font-bold">Role:
                     Freelance Developer</span>
                   <span
-                    class="px-2 py-0.5 rounded bg-surface-container-high font-mono text-[9px] text-outline uppercase">Commissioned
+                    class="px-2 py-0.5 rounded bg-surface-container-high font-mono text-[11px] text-outline uppercase">Commissioned
                     Project</span>
                 </div>
                 <a class="p-2 rounded-full hover:bg-surface-container text-on-surface transition-colors"
@@ -555,118 +646,135 @@
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">AutoCalc — Vehicle Engineering
                 Calculator</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Built AutoCalc, a vehicle engineering calculator as a freelance project for an automotive engineering
                 student. The application performs engineering calculations based on vehicle specifications, covering
                 drivetrain performance, road resistance, traction, gradeability, and clutch design through an
                 interactive analytical dashboard.
               </p>
               <!-- Automotive Calculations Dashboard Simulation -->
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6">
-                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[11px] mb-3">
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5">
+                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[12.5px] mb-3">
                   <span>ENGINEERING CALCULATION MODULES</span>
                   <span class="text-primary font-bold">STATUS: VERIFIED</span>
                 </div>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono text-[11px] mb-3">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono text-[12.5px] mb-3">
                   <div class="p-2.5 bg-surface-container-lowest rounded border border-black/5">
-                    <span class="text-outline text-[9px] uppercase block">Tractive Effort</span>
+                    <span class="text-outline text-[11px] uppercase block">Tractive Effort</span>
                     <span class="font-bold text-on-surface text-[14px]">3,420 N</span>
-                    <span class="text-[9px] text-on-surface-variant block">Gear-Ratio Drive</span>
+                    <span class="text-[11px] text-on-surface-variant block">Gear-Ratio Drive</span>
                   </div>
                   <div class="p-2.5 bg-surface-container-lowest rounded border border-black/5">
-                    <span class="text-outline text-[9px] uppercase block">Max Gradeability</span>
+                    <span class="text-outline text-[11px] uppercase block">Max Gradeability</span>
                     <span class="font-bold text-emerald-600 text-[14px]">28.4%</span>
-                    <span class="text-[9px] text-on-surface-variant block">Climb Capability</span>
+                    <span class="text-[11px] text-on-surface-variant block">Climb Capability</span>
                   </div>
                   <div class="p-2.5 bg-surface-container-lowest rounded border border-black/5">
-                    <span class="text-outline text-[9px] uppercase block">Road Drag</span>
+                    <span class="text-outline text-[11px] uppercase block">Road Drag</span>
                     <span class="font-bold text-on-surface text-[14px]">412 N</span>
-                    <span class="text-[9px] text-on-surface-variant block">Aero + Rolling</span>
+                    <span class="text-[11px] text-on-surface-variant block">Aero + Rolling</span>
                   </div>
                   <div class="p-2.5 bg-surface-container-lowest rounded border border-black/5">
-                    <span class="text-outline text-[9px] uppercase block">Clutch Torque</span>
+                    <span class="text-outline text-[11px] uppercase block">Clutch Torque</span>
                     <span class="font-bold text-on-surface text-[14px]">295 N·m</span>
-                    <span class="text-[9px] text-on-surface-variant block">Plate Design</span>
+                    <span class="text-[11px] text-on-surface-variant block">Plate Design</span>
                   </div>
                 </div>
                 <div
-                  class="flex flex-wrap items-center justify-between font-mono text-[9px] text-outline pt-1.5 border-t border-black/5 gap-2">
+                  class="flex flex-wrap items-center justify-between font-mono text-[11px] text-outline pt-1.5 border-t border-black/5 gap-2">
                   <span>Vehicle Specs &amp; Profiles</span>
                   <span>Drivetrain &amp; Resistance</span>
                   <span>Traction &amp; Load Transfer</span>
                   <span>Clutch Calculations</span>
                 </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi3" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
+      <circle class="gi-part" cx="40" cy="40" r="28" stroke="url(#gi3)" stroke-width="8" stroke-dasharray="120 56" stroke-linecap="round"/>
+      <circle class="gi-part" cx="40" cy="40" r="12" fill="url(#gi3)"/>
+    </svg>
+                </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Python</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Python</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">React</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">React</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">TypeScript</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">TypeScript</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Vite</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Vite</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">CSS</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">CSS</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Automotive
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Automotive
                 Engineering</span>
             </div>
           </div>
           <!-- Project 4: WebsyApp -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-04</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-04</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">verified_user</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">WebsyApp — Trust &amp; Security
                 Evaluation</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 AI-powered web intelligence application evaluating TLS handshake authenticity, domain age heuristics,
                 DNS record anomalies, and community consensus to detect zero-day phishing scams.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6 flex items-center justify-between">
+              <div
+                class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <div class="font-mono text-[20px] font-bold text-on-surface">98.4 / 100</div>
-                  <span class="font-eyebrow text-[9px] uppercase text-outline">Verified Trust Metric</span>
+                  <span class="font-eyebrow text-[11px] uppercase text-outline">Verified Trust Metric</span>
                 </div>
                 <div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-600">
                   <span class="material-symbols-outlined text-[24px]">shield_with_heart</span>
+                </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi4" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+      <path class="gi-part" d="M40 10 L66 22 V42 C66 56 54 66 40 70 C26 66 14 56 14 42 V22 Z" fill="url(#gi4)" fill-opacity="0.2" stroke="url(#gi4)" stroke-width="3"/>
+      <path class="gi-part" d="M29 41 L37 49 L52 33" stroke="url(#gi4)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
                 </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Web
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Web
                 Intelligence</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">LLM
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">LLM
                 Trust Score</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Cybersecurity</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Cybersecurity</span>
             </div>
           </div>
           <!-- Project 5: Visualize Business Analyst Agent -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-05</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-05</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">smart_toy</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Visualize Business Analyst Agent
               </h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Autonomous analytics agent ingesting unnormalized CSV/SQL corporate data lakes to generate executive
                 synthesis summaries, automated statistical anomaly alerts, and dynamic charts.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6">
-                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[11px] mb-2">
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5">
+                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[12.5px] mb-2">
                   <span>AGENT PIPELINE</span>
                   <span class="text-primary font-bold">STATUS: IDLE</span>
                 </div>
@@ -676,141 +784,168 @@
                   <div class="h-2 flex-1 rounded bg-primary"></div>
                   <div class="h-2 flex-1 rounded bg-surface-variant"></div>
                 </div>
-                <div class="flex justify-between font-mono text-[9px] text-outline mt-1.5">
+                <div class="flex justify-between font-mono text-[11px] text-outline mt-1.5">
                   <span>Ingest</span>
                   <span>Anomaly Check</span>
                   <span>Synthesize</span>
                   <span>Publish</span>
                 </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi5" x1="0" y1="80" x2="80" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#f43f5e"/></linearGradient></defs>
+      <rect class="gi-part" x="14" y="42" width="14" height="24" rx="7" fill="url(#gi5)" fill-opacity="0.5"/>
+      <rect class="gi-part" x="33" y="26" width="14" height="40" rx="7" fill="url(#gi5)" fill-opacity="0.75"/>
+      <rect class="gi-part" x="52" y="14" width="14" height="52" rx="7" fill="url(#gi5)"/>
+    </svg>
+                </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Agentic
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Agentic
                 AI</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Data
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Data
                 Visualization</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">LLM
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">LLM
                 Workflows</span>
             </div>
           </div>
           <!-- Project 6: Brain Tumor Detection System (Machine Learning) -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <div class="flex items-center gap-2 flex-wrap">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-06</span>
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-06</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-tag-badge text-[10px] uppercase text-on-surface">Computer
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-tag-badge text-[12px] uppercase text-on-surface">Computer
                     Vision</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-wider text-on-surface-variant font-bold">Role:
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-wider text-on-surface-variant font-bold">Role:
                     ML Developer</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[20px]">psychology</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Brain Tumor Detection System —
                 Machine Learning</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Developed an educational machine learning application that analyzes uploaded brain MRI scans and
                 predicts whether a tumor is present. Built with TensorFlow and Keras using MobileNetV2 transfer
                 learning, paired with an interactive Gradio interface for uploading scans and reviewing predictions.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6 space-y-2 font-mono text-[12px]">
+              <div
+                class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 space-y-2 font-mono text-[14px]">
                 <div class="flex justify-between items-center text-on-surface">
                   <span>Model Backbone</span>
                   <span class="font-bold text-primary">MobileNetV2 (ImageNet)</span>
                 </div>
-                <div class="flex justify-between items-center text-on-surface-variant text-[11px]">
+                <div class="flex justify-between items-center text-on-surface-variant text-[12.5px]">
                   <span>Input Pipeline</span>
                   <span>224×224 RGB // Augmentation</span>
                 </div>
-                <div class="flex justify-between items-center text-on-surface-variant text-[11px]">
+                <div class="flex justify-between items-center text-on-surface-variant text-[12.5px]">
                   <span>Web Interface</span>
                   <span class="text-on-surface font-semibold">Interactive Gradio UI</span>
                 </div>
-                <div class="pt-2 border-t border-black/5 flex items-center justify-between text-[10px] text-outline">
+                <div class="pt-2 border-t border-black/5 flex items-center justify-between text-[12px] text-outline">
                   <span>Classification: Binary (Yes / No)</span>
                   <span
-                    class="text-[9px] uppercase tracking-wider font-sans font-medium text-amber-700 bg-amber-500/10 px-1.5 py-0.5 rounded">Educational
+                    class="text-[11px] uppercase tracking-wider font-sans font-medium text-amber-700 bg-amber-500/10 px-1.5 py-0.5 rounded">Educational
                     ML • Non-Clinical</span>
+                </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi6" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+      <circle class="gi-part" cx="40" cy="40" r="28" fill="url(#gi6)" fill-opacity="0.16"/>
+      <circle class="gi-part" cx="40" cy="40" r="18" fill="url(#gi6)" fill-opacity="0.4"/>
+      <circle class="gi-part" cx="40" cy="40" r="8" fill="url(#gi6)"/>
+    </svg>
                 </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Python</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Python</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">TensorFlow</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">TensorFlow</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">MobileNetV2</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">MobileNetV2</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Gradio</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Gradio</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">PIL</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">PIL</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Image
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Image
                 Classification</span>
             </div>
           </div>
           <!-- Project 7: DineWise Review Agent -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-07</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-07</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">restaurant</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">DineWise — Local RAG Sentiment
                 Agent</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Localized Retrieval-Augmented Generation agent aggregating customer restaurant reviews to isolate
                 dish-level flavor profiles, wait-time bottlenecks, and hospitality improvement advisories.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6 flex items-center justify-between">
+              <div
+                class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 flex flex-wrap items-center justify-between gap-2">
                 <div class="space-y-1">
-                  <div class="font-mono text-[13px] font-bold text-on-surface">Local Llama-3 / RAG</div>
-                  <span class="font-eyebrow text-[9px] uppercase text-outline">Zero Cloud Data Leakage</span>
+                  <div class="font-mono text-[14.5px] font-bold text-on-surface">Local Llama-3 / RAG</div>
+                  <span class="font-eyebrow text-[11px] uppercase text-outline">Zero Cloud Data Leakage</span>
                 </div>
                 <span
-                  class="px-2 py-1 bg-surface-container rounded text-[10px] font-mono text-on-surface-variant font-bold">12ms
+                  class="px-2 py-1 bg-surface-container rounded text-[12px] font-mono text-on-surface-variant font-bold">12ms
                   RAG P95</span>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi7" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+      <path class="gi-part" d="M40 10 L48 30 L70 32 L53 46 L58 68 L40 56 L22 68 L27 46 L10 32 L32 30 Z" fill="url(#gi7)"/>
+    </svg>
+                </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Local
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Local
                 RAG</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Sentiment
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Sentiment
                 Analysis</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Ollama</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Ollama</span>
             </div>
           </div>
           <!-- Project 8: Ava — macOS AI Desktop Assistant -->
           <div
-            class="lg:col-span-2 p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[88vw] sm:w-[520px] lg:w-[580px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <div class="flex items-center gap-2 flex-wrap">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-08</span>
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-08</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-amber-500/10 text-amber-700 font-tag-badge text-[10px] uppercase flex items-center gap-1.5 font-bold">
+                    class="px-2.5 py-1 rounded bg-amber-500/10 text-amber-700 font-tag-badge text-[12px] uppercase flex items-center gap-1.5 font-bold">
                     <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
                     In Development
                   </span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-wider text-on-surface-variant font-bold">Role:
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-wider text-on-surface-variant font-bold">Role:
                     AI Application Developer</span>
                   <span
-                    class="px-2 py-0.5 rounded bg-surface-container-high font-mono text-[9px] text-outline uppercase">macOS
+                    class="px-2 py-0.5 rounded bg-surface-container-high font-mono text-[11px] text-outline uppercase">macOS
                     Desktop</span>
                 </div>
                 <div class="p-2 text-outline" title="macOS Native Application">
@@ -819,14 +954,14 @@
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Ava — macOS AI Desktop Assistant
               </h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Building Ava, a lightweight AI desktop companion for macOS that lets users select any area of their
                 screen and receive AI-powered visual analysis. Ava features a floating, always-on-top avatar with
                 interactive states, native ScreenCaptureKit integration, and visual understanding via the Gemini API.
               </p>
               <!-- macOS Window & Screen Capture Mockup -->
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6">
-                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[11px] mb-2.5">
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5">
+                <div class="flex items-center justify-between text-on-surface-variant font-mono text-[12.5px] mb-2.5">
                   <div class="flex items-center gap-2">
                     <span class="w-2.5 h-2.5 rounded-full bg-red-400 inline-block"></span>
                     <span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span>
@@ -836,409 +971,556 @@
                   <span class="text-primary font-bold">STATUS: FLOATING_ACTIVE</span>
                 </div>
                 <div
-                  class="p-3 bg-surface-container-lowest rounded border border-dashed border-primary/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-[11px]">
+                  class="p-3 bg-surface-container-lowest rounded border border-dashed border-primary/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-[12.5px]">
                   <div class="flex items-center gap-2.5">
                     <div
-                      class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-[10px] shadow-sm shrink-0">
+                      class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-[12px] shadow-sm shrink-0">
                       AVA
                     </div>
                     <div>
                       <div class="text-on-surface font-semibold">Active Selection Overlay</div>
-                      <div class="text-[10px] text-outline">Crop Rect: [X: 160, Y: 110, W: 680, H: 440]</div>
+                      <div class="text-[12px] text-outline">Crop Rect: [X: 160, Y: 110, W: 680, H: 440]</div>
                     </div>
                   </div>
                   <div class="flex items-center gap-2 self-end sm:self-auto">
                     <span
-                      class="px-2 py-1 bg-surface-container rounded text-[10px] font-mono text-on-surface font-semibold">Gemini
+                      class="px-2 py-1 bg-surface-container rounded text-[12px] font-mono text-on-surface font-semibold">Gemini
                       Vision API</span>
                     <span
-                      class="px-2 py-1 bg-emerald-500/10 text-emerald-700 rounded text-[10px] font-mono font-bold">Multimodal
+                      class="px-2 py-1 bg-emerald-500/10 text-emerald-700 rounded text-[12px] font-mono font-bold">Multimodal
                       Stream</span>
                   </div>
                 </div>
-                <div class="flex flex-wrap items-center justify-between font-mono text-[9px] text-outline mt-2 gap-2">
+                <div class="flex flex-wrap items-center justify-between font-mono text-[11px] text-outline mt-2 gap-2">
                   <span>Floating Desktop Avatar</span>
                   <span>Native Screen-Region Crop</span>
                   <span>On-Screen Visual Analysis</span>
+                </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi8" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+      <ellipse class="gi-part" cx="40" cy="40" rx="28" ry="12" transform="rotate(-30 40 40)" stroke="url(#gi8)" stroke-width="3.5"/>
+      <ellipse class="gi-part" cx="40" cy="40" rx="28" ry="12" transform="rotate(30 40 40)" stroke="url(#gi8)" stroke-width="3.5"/>
+      <circle class="gi-part" cx="40" cy="40" r="7" fill="url(#gi8)"/>
+    </svg>
                 </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Tauri</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Tauri</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">React</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">React</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">TypeScript</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">TypeScript</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Swift</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Swift</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">macOS
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">macOS
                 ScreenCaptureKit</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Gemini
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Gemini
                 API</span>
             </div>
           </div>
           <!-- Project 9: WithYou (iOS Neurodivergent App) -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-09</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-09</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">diversity_1</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">WithYou — Neurodivergent Health
                 Companion</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Native iOS application crafted in SwiftUI guiding neurodivergent individuals through structured
                 post-social debriefs, sensory overload identification, and customized emotional recharge rituals.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6 flex items-center gap-3">
+              <div
+                class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 flex flex-wrap items-center justify-between gap-2">
                 <div
-                  class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-[12px]">
+                  class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-[14px]">
                   iOS</div>
-                <div class="text-[12px] font-mono text-on-surface">Engineered with Apple Human Interface Accessibility
+                <div class="text-[14px] font-mono text-on-surface">Engineered with Apple Human Interface Accessibility
                   guidelines.</div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi9" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+      <circle class="gi-part" cx="31" cy="40" r="18" fill="url(#gi9)" fill-opacity="0.65"/>
+      <circle class="gi-part" cx="49" cy="40" r="18" fill="url(#gi9)" fill-opacity="0.65"/>
+    </svg>
+                </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">SwiftUI</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">SwiftUI</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">HealthTech</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">HealthTech</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Accessibility
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Accessibility
                 UI</span>
             </div>
           </div>
           <!-- Project 10: Social Media vs Attention Span Research (Spans 2 columns on wide) -->
           <div
-            class="lg:col-span-2 p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[88vw] sm:w-[520px] lg:w-[580px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <div class="flex items-center gap-2">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">RESEARCH-10</span>
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">RESEARCH-10</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-tag-badge text-[10px] uppercase text-on-surface">Behavioral
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-tag-badge text-[12px] uppercase text-on-surface">Behavioral
                     Data Science</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[20px]">query_stats</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Attention Span vs. Short-Form Video
                 Consumption — Statistical Study</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Empirical data study investigating sustained cognitive attention shifts correlated with short-form
                 algorithm interactions. Implemented regression diagnostics, ANOVA variance testing, and behavioral
                 clustering across collegiate demographics.
               </p>
               <div
-                class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 bg-surface-container-low rounded-lg mb-6 font-mono text-[12px]">
+                class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
                 <div>
-                  <span class="text-outline text-[9px] uppercase block">Pearson 'r'</span>
+                  <span class="text-outline text-[11px] uppercase block">Pearson 'r'</span>
                   <span class="font-bold text-on-surface text-[16px]">-0.684</span>
-                  <span class="text-[10px] text-on-surface-variant block">Negative Correlation</span>
+                  <span class="text-[12px] text-on-surface-variant block">Negative Correlation</span>
                 </div>
                 <div>
-                  <span class="text-outline text-[9px] uppercase block">Significance</span>
+                  <span class="text-outline text-[11px] uppercase block">Significance</span>
                   <span class="font-bold text-on-surface text-[16px]">p &lt; 0.001</span>
-                  <span class="text-[10px] text-on-surface-variant block">High Confidence</span>
+                  <span class="text-[12px] text-on-surface-variant block">High Confidence</span>
                 </div>
                 <div>
-                  <span class="text-outline text-[9px] uppercase block">Sample Cohort</span>
+                  <span class="text-outline text-[11px] uppercase block">Sample Cohort</span>
                   <span class="font-bold text-on-surface text-[16px]">n = 450+</span>
-                  <span class="text-[10px] text-on-surface-variant block">Cross-sectional</span>
+                  <span class="text-[12px] text-on-surface-variant block">Cross-sectional</span>
+                </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi10" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#f43f5e"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+      <polygon class="gi-part" points="40,12 68,62 12,62" fill="url(#gi10)" fill-opacity="0.75"/>
+      <circle class="gi-part" cx="40" cy="44" r="9" fill="#ffffff"/>
+    </svg>
                 </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Data
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Data
                 Science</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Hypothesis
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Hypothesis
                 Testing</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Statistical
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Statistical
                 Modeling</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Seaborn
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Seaborn
                 / Pandas</span>
             </div>
           </div>
           <!-- Project 11: MacroMitra (Indian Macro Friend) -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-11</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-11</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">nutrition</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">MacroMitra — Indian Nutrition
                 Intelligence</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Full-stack nutrition optimization application calibrated specifically for diverse Indian regional
                 cuisines, spice-dense macro calculations, and vegetarian protein composition profiling.
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">Macro Profile</span>
+                  <span class="text-emerald-600 font-bold text-[12px]">INDIAN CUISINE DB</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi11" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs>
+      <path class="gi-part" d="M40 12 C56 12 68 24 68 40 C52 40 40 28 40 12 Z" fill="url(#gi11)"/>
+      <path class="gi-part" d="M12 40 C12 24 24 12 40 12 C40 28 28 40 12 40 Z" fill="url(#gi11)" fill-opacity="0.6"/>
+      <path class="gi-part" d="M40 68 C24 68 12 56 12 40 C28 40 40 52 40 68 Z" fill="url(#gi11)" fill-opacity="0.8"/>
+      <path class="gi-part" d="M68 40 C68 56 56 68 40 68 C40 52 52 40 68 40 Z" fill="url(#gi11)" fill-opacity="0.45"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">HealthTech</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">HealthTech</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Full-Stack</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Full-Stack</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Analytics</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Analytics</span>
             </div>
           </div>
           <!-- Project 12: StockSense (Large Featured Card) -->
           <div
-            class="lg:col-span-2 p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[88vw] sm:w-[520px] lg:w-[580px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <div class="flex items-center gap-2">
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-12</span>
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-12</span>
                   <span
-                    class="px-2.5 py-1 rounded bg-surface-container font-tag-badge text-[10px] uppercase text-on-surface">MLOps
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-tag-badge text-[12px] uppercase text-on-surface">MLOps
                     &amp; Forecasting</span>
+                  <span
+                    class="px-3 py-1 rounded-full bg-amber-50 border border-amber-500/25 font-tag-badge text-[12px] uppercase text-amber-700">In Development</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[20px]">monitoring</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">StockSense — MLOps Stock
                 Forecasting Pipeline</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 End-to-end machine learning pipeline and MLOps dashboard for stock forecasting featuring automated ETL
                 ingestion, data cleaning, feature engineering, LightGBM model training, experiment tracking, performance
                 monitoring, and containerized deployment via Docker.
               </p>
               <div
-                class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 bg-surface-container-low rounded-lg mb-6 font-mono text-[12px]">
+                class="grid grid-cols-1 sm:grid-cols-3 gap-3 p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
                 <div>
-                  <span class="text-outline text-[9px] uppercase block">Model Engine</span>
+                  <span class="text-outline text-[11px] uppercase block">Model Engine</span>
                   <span class="font-bold text-on-surface text-[16px]">LightGBM</span>
-                  <span class="text-[10px] text-on-surface-variant block">Feature Engineered</span>
+                  <span class="text-[12px] text-on-surface-variant block">Feature Engineered</span>
                 </div>
                 <div>
-                  <span class="text-outline text-[9px] uppercase block">Data Pipeline</span>
+                  <span class="text-outline text-[11px] uppercase block">Data Pipeline</span>
                   <span class="font-bold text-on-surface text-[16px]">Auto ETL</span>
-                  <span class="text-[10px] text-on-surface-variant block">Ingest &amp; Cleaning</span>
+                  <span class="text-[12px] text-on-surface-variant block">Ingest &amp; Cleaning</span>
                 </div>
                 <div>
-                  <span class="text-outline text-[9px] uppercase block">Deployment</span>
+                  <span class="text-outline text-[11px] uppercase block">Deployment</span>
                   <span class="font-bold text-on-surface text-[16px]">Docker</span>
-                  <span class="text-[10px] text-on-surface-variant block">Experiment Tracking</span>
+                  <span class="text-[12px] text-on-surface-variant block">Experiment Tracking</span>
+                </div>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi12" x1="0" y1="80" x2="80" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+      <path class="gi-part" d="M14 54 L30 38 L44 46 L66 20" stroke="url(#gi12)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="gi-part" cx="66" cy="20" r="6" fill="url(#gi12)"/>
+    </svg>
                 </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">MLOps</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">MLOps</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">LightGBM</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">LightGBM</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Docker</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Docker</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">ETL
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">ETL
                 Pipeline</span>
             </div>
           </div>
           <!-- Project 13: Clark - Your Digital Twin -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-13</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-13</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">psychology</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Clark — Your Digital Twin</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Personal AI assistant for managing documents, notes, and tasks, integrating RAG-based retrieval with
                 cloud and locally hosted language models.
               </p>
-              <div class="p-4 bg-surface-container-low rounded-lg mb-6 font-mono text-[12px]">
+              <div
+                class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
                 <div class="flex items-center justify-between mb-1">
-                  <span class="text-outline text-[9px] uppercase">Architecture</span>
-                  <span class="text-emerald-600 font-bold text-[10px]">HYBRID LLM</span>
+                  <span class="text-outline text-[11px] uppercase">Architecture</span>
+                  <span class="text-emerald-600 font-bold text-[12px]">HYBRID LLM</span>
                 </div>
                 <span class="text-on-surface font-bold">RAG Retrieval + Local &amp; Cloud Models</span>
+              
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi13" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs>
+      <polygon class="gi-part" points="40,10 66,25 66,55 40,70 14,55 14,25" fill="url(#gi13)" fill-opacity="0.2" stroke="url(#gi13)" stroke-width="3.5"/>
+      <polygon class="gi-part" points="40,24 54,32 54,48 40,56 26,48 26,32" fill="url(#gi13)"/>
+    </svg>
+                </div>
               </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">RAG</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">RAG</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Local
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Local
                 LLMs</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">AI
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">AI
                 Assistant</span>
             </div>
           </div>
           <!-- Project 14: Vaidha AI -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-14</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-14</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">description</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Vaidha AI — Documentation
                 Assistant</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Co-developed platform simplifying Indian documentation and administrative processes using conversational
                 AI, FastAPI, and Groq-hosted language models.
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">Doc Pipeline</span>
+                  <span class="text-indigo-600 font-bold text-[12px]">GROQ + FASTAPI</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi14" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+      <rect class="gi-part" x="18" y="14" width="44" height="52" rx="10" fill="url(#gi14)" fill-opacity="0.2" stroke="url(#gi14)" stroke-width="3"/>
+      <path class="gi-part" d="M28 32 H52 M28 42 H46 M28 52 H40" stroke="url(#gi14)" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">FastAPI</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">FastAPI</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Groq
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Groq
                 LLMs</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Conversational
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Conversational
                 AI</span>
             </div>
           </div>
           <!-- Project 15: Wi-Fi Guardian -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-15</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-15</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">wifi_lock</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Wi-Fi Guardian — macOS Security
                 Analyzer</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 macOS Wi-Fi security analyzer that detects suspicious networks, rogue access points, and potential
                 wireless security threats.
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">RF Telemetry</span>
+                  <span class="text-sky-600 font-bold text-[12px]">ROGUE AP SCAN</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi15" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+      <path class="gi-part" d="M16 34 C30 20 50 20 64 34" stroke="url(#gi15)" stroke-width="4.5" stroke-linecap="round"/>
+      <path class="gi-part" d="M24 46 C33 36 47 36 56 46" stroke="url(#gi15)" stroke-width="4.5" stroke-linecap="round"/>
+      <circle class="gi-part" cx="40" cy="58" r="5" fill="url(#gi15)"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">macOS</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">macOS</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Network
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Network
                 Security</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Threat
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Threat
                 Detection</span>
             </div>
           </div>
           <!-- Project 16: RepoLens -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-16</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-16</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">code_blocks</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">RepoLens — GitHub Repository
                 Evaluator</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 GitHub repository evaluation tool that uses DSA-based metrics and structural heuristics to analyze and
                 score code repositories.
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">Hygiene Score</span>
+                  <span class="text-indigo-600 font-bold text-[12px]">MCP + AST AUDIT</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi16" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+      <rect class="gi-part" x="16" y="16" width="20" height="48" rx="10" fill="url(#gi16)"/>
+      <rect class="gi-part" x="44" y="16" width="20" height="20" rx="10" fill="url(#gi16)" fill-opacity="0.6"/>
+      <rect class="gi-part" x="44" y="44" width="20" height="20" rx="6" fill="url(#gi16)" fill-opacity="0.85"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">DSA
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">DSA
                 Metrics</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">GitHub
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">GitHub
                 API</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Code
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Code
                 Analysis</span>
             </div>
           </div>
           <!-- Project 17: Squad App -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-17</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-17</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">groups</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Squad App — Social Friendship
                 Tracker</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Social friendship-tracking application featuring dynamic friendship levels, shared milestones, and
                 gamified progression.
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">Team Sync</span>
+                  <span class="text-violet-600 font-bold text-[12px]">REAL-TIME MATCH</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi17" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+      <circle class="gi-part" cx="40" cy="24" r="10" fill="url(#gi17)"/>
+      <circle class="gi-part" cx="24" cy="52" r="10" fill="url(#gi17)" fill-opacity="0.7"/>
+      <circle class="gi-part" cx="56" cy="52" r="10" fill="url(#gi17)" fill-opacity="0.7"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Social
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Social
                 App</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Gamification</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Gamification</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Product
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Product
                 Design</span>
             </div>
           </div>
           <!-- Project 18: Hungr -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
+              <div class="flex items-center justify-between gap-3 mb-2.5">
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-18</span>
+                  class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-18</span>
                 <span class="material-symbols-outlined text-outline text-[20px]">restaurant</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">Hungr — Swiggy MCP Food Discovery
               </h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Mobile-first food discovery and ordering application integrated directly with Swiggy through Model
                 Context Protocol (MCP).
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">Order Flow</span>
+                  <span class="text-amber-600 font-bold text-[12px]">LIVE DISPATCH</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi18" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#f97316"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+      <path class="gi-part" d="M40 12 A28 28 0 0 1 68 40 H40 Z" fill="url(#gi18)"/>
+      <path class="gi-part" d="M40 40 H68 A28 28 0 0 1 40 68 Z" fill="url(#gi18)" fill-opacity="0.75"/>
+      <path class="gi-part" d="M12 40 A28 28 0 0 1 40 12 V40 Z" fill="url(#gi18)" fill-opacity="0.5"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">MCP</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">MCP</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Swiggy
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Swiggy
                 API</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Mobile-First</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Mobile-First</span>
             </div>
           </div>
           <!-- Project 19: DriverSaathi -->
           <div
-            class="p-6 md:p-8 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            class="project-slide shrink-0 w-[86vw] sm:w-[440px] lg:w-[480px] p-5 md:p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
             <div>
-              <div class="flex items-center justify-between gap-4 mb-4">
-                <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-eyebrow text-[9px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-19</span>
+              <div class="flex items-center justify-between gap-3 mb-2.5">
+                <div class="flex items-center gap-2">
+                  <span
+                    class="px-3 py-1 rounded-full bg-surface-container border border-black/[0.05] font-eyebrow text-[11px] uppercase tracking-widest text-on-surface font-bold">SYSTEM-19</span>
+                  <span
+                    class="px-3 py-1 rounded-full bg-amber-50 border border-amber-500/25 font-tag-badge text-[12px] uppercase text-amber-700">In Development</span>
+                </div>
                 <span class="material-symbols-outlined text-outline text-[20px]">local_taxi</span>
               </div>
               <h3 class="font-headline-card text-headline-card text-on-surface mb-2">DriverSaathi — Driver Utility
                 Platform</h3>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+              <p class="font-body-sm text-[15px] text-on-surface-variant leading-relaxed mb-3.5">
                 Utility platform for Indian drivers featuring turn-by-turn navigation, localized language support, and
                 rider-focused operational tools.
               </p>
+              <div class="p-3 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl mb-3.5 font-mono text-[14px]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-outline text-[11px] uppercase">Telemetry</span>
+                  <span class="text-emerald-600 font-bold text-[12px]">FLEET ASSIST</span>
+                </div>
+                <div class="mt-2.5 w-full h-20 rounded-xl overflow-hidden border border-black/[0.05] bg-slate-50/90 flex items-center justify-center col-span-full">
+                  <svg class="gsap-proj-icon w-[52px] h-[52px]" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gi19" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#10b981"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
+      <rect class="gi-part" x="14" y="24" width="52" height="32" rx="16" fill="url(#gi19)" fill-opacity="0.2" stroke="url(#gi19)" stroke-width="3.5"/>
+      <circle class="gi-part" cx="50" cy="40" r="9" fill="url(#gi19)"/>
+    </svg>
+                </div>
+              </div>
             </div>
             <div class="flex flex-wrap gap-2 pt-2">
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Navigation</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Navigation</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Localization</span>
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Localization</span>
               <span
-                class="px-2.5 py-1 rounded bg-surface-container text-[11px] font-tag-badge uppercase text-on-surface">Utility
+                class="px-3.5 py-1.5 rounded-full bg-surface-container/80 border border-black/[0.05] text-[12.5px] font-tag-badge uppercase text-on-surface">Utility
                 Platform</span>
             </div>
           </div>
+        </div>
         </div>
       </section>
       <!-- CORE STACK & SYSTEMS ARCHITECTURE (CARD MATRIX) -->
@@ -1260,180 +1542,180 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- Col 1: Agentic & AI -->
           <div
-            class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex flex-col justify-between">
+            class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex flex-col justify-between">
             <div>
               <div
-                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center mb-4 text-on-surface">
+                class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center mb-4 text-on-surface">
                 <span class="material-symbols-outlined text-[22px]">smart_toy</span>
               </div>
               <h3 class="font-headline-card text-[20px] font-bold text-on-surface mb-2">Agentic &amp; AI</h3>
-              <p class="font-body-sm text-[13px] text-on-surface-variant mb-6">Orchestrating multi-agent systems and
+              <p class="font-body-sm text-[14.5px] text-on-surface-variant mb-6">Orchestrating multi-agent systems and
                 low-latency retrieval pipelines.</p>
               <div class="space-y-2">
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Gemini Enterprise</span>
-                  <span class="text-[10px] text-outline">Production</span>
+                  <span class="text-[12px] text-outline">Production</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">LangChain &amp; RAG</span>
-                  <span class="text-[10px] text-outline">Advanced</span>
+                  <span class="text-[12px] text-outline">Advanced</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">n8n Automation</span>
-                  <span class="text-[10px] text-outline">Workflows</span>
+                  <span class="text-[12px] text-outline">Workflows</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Pinecone Vector DB</span>
-                  <span class="text-[10px] text-outline">Embeddings</span>
+                  <span class="text-[12px] text-outline">Embeddings</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Claude Code / CodeRabbit</span>
-                  <span class="text-[10px] text-outline">Tooling</span>
+                  <span class="text-[12px] text-outline">Tooling</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Local LLM Benchmarking</span>
-                  <span class="text-[10px] text-outline">Ollama/vLLM</span>
+                  <span class="text-[12px] text-outline">Ollama/vLLM</span>
                 </div>
               </div>
             </div>
           </div>
           <!-- Col 2: Languages & Frameworks -->
           <div
-            class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex flex-col justify-between">
+            class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex flex-col justify-between">
             <div>
               <div
-                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center mb-4 text-on-surface">
+                class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center mb-4 text-on-surface">
                 <span class="material-symbols-outlined text-[22px]">code</span>
               </div>
               <h3 class="font-headline-card text-[20px] font-bold text-on-surface mb-2">Languages &amp; Core</h3>
-              <p class="font-body-sm text-[13px] text-on-surface-variant mb-6">Strong foundation in object-oriented,
+              <p class="font-body-sm text-[14.5px] text-on-surface-variant mb-6">Strong foundation in object-oriented,
                 functional, and typed paradigms.</p>
               <div class="space-y-2">
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Python (PyData stack)</span>
-                  <span class="text-[10px] text-outline">Primary</span>
+                  <span class="text-[12px] text-outline">Primary</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Java / Maven</span>
-                  <span class="text-[10px] text-outline">Enterprise</span>
+                  <span class="text-[12px] text-outline">Enterprise</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">TypeScript / JS</span>
-                  <span class="text-[10px] text-outline">Full Stack</span>
+                  <span class="text-[12px] text-outline">Full Stack</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">SwiftUI (iOS)</span>
-                  <span class="text-[10px] text-outline">Mobile</span>
+                  <span class="text-[12px] text-outline">Mobile</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Flask &amp; FastAPIs</span>
-                  <span class="text-[10px] text-outline">REST APIs</span>
+                  <span class="text-[12px] text-outline">REST APIs</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">React / Tailwind CSS</span>
-                  <span class="text-[10px] text-outline">Frontend</span>
+                  <span class="text-[12px] text-outline">Frontend</span>
                 </div>
               </div>
             </div>
           </div>
           <!-- Col 3: Data & Distributed Systems -->
           <div
-            class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex flex-col justify-between">
+            class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex flex-col justify-between">
             <div>
               <div
-                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center mb-4 text-on-surface">
+                class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center mb-4 text-on-surface">
                 <span class="material-symbols-outlined text-[22px]">database</span>
               </div>
               <h3 class="font-headline-card text-[20px] font-bold text-on-surface mb-2">Distributed Data</h3>
-              <p class="font-body-sm text-[13px] text-on-surface-variant mb-6">Database modeling, distributed caches,
+              <p class="font-body-sm text-[14.5px] text-on-surface-variant mb-6">Database modeling, distributed caches,
                 and streaming brokers.</p>
               <div class="space-y-2">
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">PostgreSQL &amp; MySQL</span>
-                  <span class="text-[10px] text-outline">Relational</span>
+                  <span class="text-[12px] text-outline">Relational</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Apache Cassandra</span>
-                  <span class="text-[10px] text-outline">NoSQL BigData</span>
+                  <span class="text-[12px] text-outline">NoSQL BigData</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Apache Kafka</span>
-                  <span class="text-[10px] text-outline">Streaming</span>
+                  <span class="text-[12px] text-outline">Streaming</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Redis Cache</span>
-                  <span class="text-[10px] text-outline">In-Memory</span>
+                  <span class="text-[12px] text-outline">In-Memory</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">MongoDB</span>
-                  <span class="text-[10px] text-outline">Document</span>
+                  <span class="text-[12px] text-outline">Document</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">SQLite</span>
-                  <span class="text-[10px] text-outline">Embedded</span>
+                  <span class="text-[12px] text-outline">Embedded</span>
                 </div>
               </div>
             </div>
           </div>
           <!-- Col 4: Cloud & DevOps -->
           <div
-            class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex flex-col justify-between">
+            class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex flex-col justify-between">
             <div>
               <div
-                class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center mb-4 text-on-surface">
+                class="w-10 h-10 rounded-2xl bg-surface-container flex items-center justify-center mb-4 text-on-surface">
                 <span class="material-symbols-outlined text-[22px]">cloud_sync</span>
               </div>
               <h3 class="font-headline-card text-[20px] font-bold text-on-surface mb-2">Cloud &amp; DevOps</h3>
-              <p class="font-body-sm text-[13px] text-on-surface-variant mb-6">Continuous deployment pipelines and
+              <p class="font-body-sm text-[14.5px] text-on-surface-variant mb-6">Continuous deployment pipelines and
                 container cluster management.</p>
               <div class="space-y-2">
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">AWS &amp; GCP</span>
-                  <span class="text-[10px] text-outline">Certified</span>
+                  <span class="text-[12px] text-outline">Certified</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Microsoft Azure</span>
-                  <span class="text-[10px] text-outline">Cloud Infra</span>
+                  <span class="text-[12px] text-outline">Cloud Infra</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Docker Containers</span>
-                  <span class="text-[10px] text-outline">Packaging</span>
+                  <span class="text-[12px] text-outline">Packaging</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Kubernetes (K8s)</span>
-                  <span class="text-[10px] text-outline">Orchestration</span>
+                  <span class="text-[12px] text-outline">Orchestration</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Jenkins &amp; CI/CD</span>
-                  <span class="text-[10px] text-outline">Automation</span>
+                  <span class="text-[12px] text-outline">Automation</span>
                 </div>
                 <div
-                  class="flex items-center justify-between p-2 rounded bg-surface-container-low font-mono text-[12px]">
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-surface-container-low/80 border border-black/[0.04] font-mono text-[14px]">
                   <span class="text-on-surface">Git / GitHub Actions</span>
-                  <span class="text-[10px] text-outline">VCS</span>
+                  <span class="text-[12px] text-outline">VCS</span>
                 </div>
               </div>
             </div>
@@ -1457,9 +1739,9 @@
             <div class="space-y-4">
               <!-- Award 1 -->
               <div
-                class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex items-start gap-4">
+                class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex items-start gap-4">
                 <div
-                  class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 flex items-center justify-center text-on-surface">
+                  class="w-12 h-12 rounded-2xl bg-surface-container flex-shrink-0 flex items-center justify-center text-on-surface">
                   <span class="material-symbols-outlined text-[28px]">military_tech</span>
                 </div>
                 <div>
@@ -1467,7 +1749,7 @@
                     <span class="font-headline-card text-[18px] font-bold text-on-surface">National Cyber Olympiad — 2x
                       Gold Medalist</span>
                     <span
-                      class="font-eyebrow text-[9px] uppercase px-2 py-0.5 rounded bg-surface-container font-bold text-on-surface">Consecutive</span>
+                      class="font-eyebrow text-[11px] uppercase px-2 py-0.5 rounded bg-surface-container font-bold text-on-surface">Consecutive</span>
                   </div>
                   <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
                     Awarded Gold Medal honors two consecutive years in nationwide competitive computing, algorithm
@@ -1477,9 +1759,9 @@
               </div>
               <!-- Award 2 -->
               <div
-                class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex items-start gap-4">
+                class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex items-start gap-4">
                 <div
-                  class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 flex items-center justify-center text-on-surface">
+                  class="w-12 h-12 rounded-2xl bg-surface-container flex-shrink-0 flex items-center justify-center text-on-surface">
                   <span class="material-symbols-outlined text-[28px]">workspace_premium</span>
                 </div>
                 <div>
@@ -1495,9 +1777,9 @@
               </div>
               <!-- Team Airavat Drone -->
               <div
-                class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm flex items-start gap-4">
+                class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm flex items-start gap-4">
                 <div
-                  class="w-12 h-12 rounded-lg bg-surface-container flex-shrink-0 flex items-center justify-center text-on-surface">
+                  class="w-12 h-12 rounded-2xl bg-surface-container flex-shrink-0 flex items-center justify-center text-on-surface">
                   <span class="material-symbols-outlined text-[28px]">flight</span>
                 </div>
                 <div>
@@ -1511,18 +1793,20 @@
               </div>
               <!-- Community & Content -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div class="p-5 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm">
+                <div
+                  class="p-5 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm">
                   <span class="material-symbols-outlined text-primary text-[24px] mb-2">volunteer_activism</span>
                   <h4 class="font-headline-card text-[16px] font-bold text-on-surface">Social Impact Volunteer</h4>
-                  <p class="font-body-sm text-[12px] text-on-surface-variant mt-1">
+                  <p class="font-body-sm text-[14px] text-on-surface-variant mt-1">
                     Active service volunteer at Bharat Seva Ashram Sangha, Navi Mumbai, coordinating humanitarian
                     assistance initiatives.
                   </p>
                 </div>
-                <div class="p-5 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm">
+                <div
+                  class="p-5 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm">
                   <span class="material-symbols-outlined text-primary text-[24px] mb-2">smart_display</span>
                   <h4 class="font-headline-card text-[16px] font-bold text-on-surface">Technical Creator</h4>
-                  <p class="font-body-sm text-[12px] text-on-surface-variant mt-1">
+                  <p class="font-body-sm text-[14px] text-on-surface-variant mt-1">
                     Built and nurtured a community of <strong>10,000+ subscribers</strong> on YouTube demystifying
                     software architecture and AI tooling.
                   </p>
@@ -1541,47 +1825,50 @@
               </h2>
             </div>
             <!-- Atlas Skilltech Primary Card -->
-            <div class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm">
+            <div
+              class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm">
               <div class="flex items-center justify-between mb-3">
-                <span class="font-eyebrow text-[9px] uppercase tracking-widest text-primary font-bold">DEGREE
+                <span class="font-eyebrow text-[11px] uppercase tracking-widest text-primary font-bold">DEGREE
                   PROGRAM</span>
                 <span
-                  class="px-2.5 py-1 rounded bg-surface-container font-mono text-[11px] font-bold text-on-surface">2023
+                  class="px-2.5 py-1 rounded bg-surface-container font-mono text-[12.5px] font-bold text-on-surface">2023
                   — 2027</span>
               </div>
               <h3 class="font-headline-card text-[20px] font-bold text-on-surface">Atlas SkillTech University</h3>
               <p class="font-lead-accent text-[15px] italic text-on-surface-variant mb-4">B.Tech in Computer Science •
                 Artificial Intelligence &amp; Machine Learning</p>
-              <div class="p-4 bg-surface-container-low rounded-lg flex items-center justify-between font-mono">
+              <div
+                class="p-4 bg-surface-container-low/80 border border-black/[0.04] rounded-2xl flex items-center justify-between font-mono">
                 <div>
-                  <span class="text-[9px] uppercase text-outline block">Cumulative Evaluation</span>
-                  <span class="text-[22px] font-bold text-on-surface">9.2 CGPA</span>
+                  <span class="text-[11px] uppercase text-outline block">Cumulative Evaluation</span>
+                  <span class="text-[22px] font-bold text-on-surface">9+ CGPA</span>
                 </div>
                 <div class="text-right">
-                  <span class="text-[9px] uppercase text-outline block">Official Status</span>
-                  <span class="text-[12px] font-bold text-emerald-600">Top 2% Cohort</span>
+                  <span class="text-[11px] uppercase text-outline block">Official Status</span>
+                  <span class="text-[14px] font-bold text-emerald-600">Top 1% Cohort</span>
                 </div>
               </div>
-              <div class="grid grid-cols-2 gap-3 mt-4 pt-3 border-t border-black/5 font-mono text-[12px]">
+              <div class="grid grid-cols-2 gap-3 mt-4 pt-3 border-t border-black/5 font-mono text-[14px]">
                 <div>
-                  <span class="text-[10px] text-outline block">HSC (12th Board)</span>
+                  <span class="text-[12px] text-outline block">HSC (12th Board)</span>
                   <span class="font-bold text-on-surface">75.00%</span>
                 </div>
                 <div>
-                  <span class="text-[10px] text-outline block">SSC (10th Board)</span>
+                  <span class="text-[12px] text-outline block">SSC (10th Board)</span>
                   <span class="font-bold text-on-surface">95.00%</span>
                 </div>
               </div>
             </div>
             <!-- Industry Certifications Matrix -->
-            <div class="p-6 bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-sm space-y-3">
-              <span class="font-eyebrow text-[9px] uppercase tracking-widest text-outline block mb-2">PROFESSIONAL
+            <div
+              class="p-6 bg-surface-container-lowest/95 backdrop-blur-md rounded-[2rem] border border-black/[0.06] shadow-sm space-y-3">
+              <span class="font-eyebrow text-[11px] uppercase tracking-widest text-outline block mb-2">PROFESSIONAL
                 LICENSES</span>
               <div class="flex items-start justify-between pb-2.5 border-b border-black/5">
                 <div>
                   <div class="font-headline-card text-[14px] font-bold text-on-surface">Introduction to Generative AI
                   </div>
-                  <span class="font-mono text-[11px] text-on-surface-variant">Google</span>
+                  <span class="font-mono text-[12.5px] text-on-surface-variant">Google</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[18px]">verified</span>
               </div>
@@ -1589,7 +1876,7 @@
                 <div>
                   <div class="font-headline-card text-[14px] font-bold text-on-surface">Prompt Engineering with GitHub
                     Copilot</div>
-                  <span class="font-mono text-[11px] text-on-surface-variant">Microsoft</span>
+                  <span class="font-mono text-[12.5px] text-on-surface-variant">Microsoft</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[18px]">verified</span>
               </div>
@@ -1597,7 +1884,7 @@
                 <div>
                   <div class="font-headline-card text-[14px] font-bold text-on-surface">Cloud Computing Foundations •
                     Network &amp; Security</div>
-                  <span class="font-mono text-[11px] text-on-surface-variant">Google Cloud Platform</span>
+                  <span class="font-mono text-[12.5px] text-on-surface-variant">Google Cloud Platform</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[18px]">verified</span>
               </div>
@@ -1605,7 +1892,7 @@
                 <div>
                   <div class="font-headline-card text-[14px] font-bold text-on-surface">ChatGPT Prompt Engineering for
                     Developers</div>
-                  <span class="font-mono text-[11px] text-on-surface-variant">OpenAI • DeepLearning.AI</span>
+                  <span class="font-mono text-[12.5px] text-on-surface-variant">OpenAI • DeepLearning.AI</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[18px]">verified</span>
               </div>
@@ -1613,7 +1900,7 @@
                 <div>
                   <div class="font-headline-card text-[14px] font-bold text-on-surface">Fundamentals of Machine Learning
                     &amp; AI</div>
-                  <span class="font-mono text-[11px] text-on-surface-variant">Amazon Web Services (AWS)</span>
+                  <span class="font-mono text-[12.5px] text-on-surface-variant">Amazon Web Services (AWS)</span>
                 </div>
                 <span class="material-symbols-outlined text-outline text-[18px]">verified</span>
               </div>
@@ -1626,15 +1913,10 @@
         class="w-full max-w-[1440px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-2xl mb-space-2xl"
         id="contact">
         <div
-          class="p-8 md:p-12 lg:p-16 bg-surface-container-lowest/95 backdrop-blur-xl rounded-2xl shadow-xl relative overflow-hidden">
+          class="p-8 md:p-12 lg:p-16 bg-surface-container-lowest/95 backdrop-blur-xl rounded-[2.25rem] border border-black/[0.06] shadow-xl relative overflow-hidden">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
             <!-- Column 1: Invitation -->
             <div class="lg:col-span-6 space-y-6">
-              <div
-                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-on-surface font-eyebrow text-[9px] uppercase tracking-widest font-bold">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Open for High-Impact Fellowships
-                &amp; Engineering Roles
-              </div>
               <h2
                 class="font-display-footer text-display-footer-mobile md:text-display-footer text-on-surface font-bold tracking-tight leading-[0.95]">
                 Let's build intelligent systems together.
@@ -1643,7 +1925,7 @@
                 Whether you are scaling distributed LLM pipelines, architecting agentic microservices, or tackling
                 foundational computer science challenges—my inbox is open.
               </p>
-              <div class="space-y-3 pt-2 font-mono text-[13px]">
+              <div class="space-y-3 pt-2 font-mono text-[14.5px]">
                 <div class="flex items-center gap-3 text-on-surface">
                   <span class="material-symbols-outlined text-[18px] text-outline">alternate_email</span>
                   <span id="email-address">rohankapoor2460@gmail.com</span>
@@ -1661,23 +1943,24 @@
               </div>
               <!-- Social Links -->
               <div class="flex flex-wrap items-center gap-3 pt-4">
-                <a class="px-4 py-2 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-tag-badge text-[11px] uppercase tracking-wider flex items-center gap-2 transition-colors"
+                <a class="px-4 py-2 rounded-full bg-surface-container hover:bg-surface-container-high border border-black/[0.05] text-on-surface font-tag-badge text-[12.5px] uppercase tracking-wider flex items-center gap-2 transition-colors"
                   href="https://www.linkedin.com/in/rohan-kapoor-420689314" rel="noreferrer" target="_blank">
                   <span class="material-symbols-outlined text-[16px]">share</span> LinkedIn
                 </a>
-                <a class="px-4 py-2 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-tag-badge text-[11px] uppercase tracking-wider flex items-center gap-2 transition-colors"
+                <a class="px-4 py-2 rounded-full bg-surface-container hover:bg-surface-container-high border border-black/[0.05] text-on-surface font-tag-badge text-[12.5px] uppercase tracking-wider flex items-center gap-2 transition-colors"
                   href="https://github.com/rohankapoor0" rel="noreferrer" target="_blank">
                   <span class="material-symbols-outlined text-[16px]">terminal</span> GitHub
                 </a>
               </div>
             </div>
             <!-- Column 2: Minimal Direct Dispatch Form -->
-            <div class="lg:col-span-6 mt-8 lg:mt-0 p-6 md:p-8 bg-surface-container-low rounded-xl">
+            <div
+              class="lg:col-span-6 mt-8 lg:mt-0 p-6 md:p-8 bg-surface-container-low/80 border border-black/[0.05] rounded-[1.75rem]">
               <span class="font-eyebrow text-eyebrow uppercase text-outline block mb-4">Direct Message Channel</span>
               <form class="space-y-4"
                 onsubmit="event.preventDefault(); alert('Transmission confirmed. Rohan Kapoor will be in touch shortly.');">
                 <div>
-                  <label class="font-eyebrow text-[10px] uppercase text-on-surface-variant block mb-1.5 font-bold">Your
+                  <label class="font-eyebrow text-[12px] uppercase text-on-surface-variant block mb-1.5 font-bold">Your
                     Full Name • Organization</label>
                   <input
                     class="w-full px-4 py-3 bg-surface-container-lowest text-on-surface font-body-sm text-[14px] rounded outline-none focus:ring-1 focus:ring-primary shadow-sm"
@@ -1685,7 +1968,7 @@
                 </div>
                 <div>
                   <label
-                    class="font-eyebrow text-[10px] uppercase text-on-surface-variant block mb-1.5 font-bold">Direct
+                    class="font-eyebrow text-[12px] uppercase text-on-surface-variant block mb-1.5 font-bold">Direct
                     Email</label>
                   <input
                     class="w-full px-4 py-3 bg-surface-container-lowest text-on-surface font-body-sm text-[14px] rounded outline-none focus:ring-1 focus:ring-primary shadow-sm"
@@ -1693,7 +1976,7 @@
                 </div>
                 <div>
                   <label
-                    class="font-eyebrow text-[10px] uppercase text-on-surface-variant block mb-1.5 font-bold">Inquiry
+                    class="font-eyebrow text-[12px] uppercase text-on-surface-variant block mb-1.5 font-bold">Inquiry
                     Context / Architecture Scope</label>
                   <textarea
                     class="w-full px-4 py-3 bg-surface-container-lowest text-on-surface font-body-sm text-[14px] rounded outline-none focus:ring-1 focus:ring-primary shadow-sm resize-none"
@@ -1723,89 +2006,23 @@
       <div
         class="flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant">
         <div>© 2025 Rohan Kapoor. All rights reserved.</div>
-        <div class="font-eyebrow text-[9px] uppercase tracking-widest text-outline">AI &amp; Machine Learning Engineer
+        <div class="font-eyebrow text-[11px] uppercase tracking-widest text-outline">AI &amp; Machine Learning Engineer
         </div>
       </div>
     </div>
   </footer>
-  <script>
-      // High-performance 60fps cubic-bezier smooth scroll for tabs
-      (function () {
-        let currentScrollRaf = null;
-
-        // Custom quintic ease-in-out easing for silky smooth gliding
-        function easeInOutCubic(t) {
-          return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-        }
-
-        function smoothScrollTo(targetY, duration) {
-          if (currentScrollRaf) {
-            cancelAnimationFrame(currentScrollRaf);
-            currentScrollRaf = null;
-          }
-
-          const startY = window.pageYOffset;
-          const difference = targetY - startY;
-          if (Math.abs(difference) < 4) {
-            window.scrollTo(0, targetY);
-            return;
-          }
-
-          // Dynamic duration based on travel distance: snappy for close, generous for far
-          const calculatedDuration = duration || Math.min(1000, Math.max(500, Math.abs(difference) * 0.45));
-          let startTime = null;
-
-          function step(timestamp) {
-            if (!startTime) startTime = timestamp;
-            const progress = Math.min((timestamp - startTime) / calculatedDuration, 1);
-            const ease = easeInOutCubic(progress);
-
-            window.scrollTo(0, startY + difference * ease);
-
-            if (progress < 1) {
-              currentScrollRaf = requestAnimationFrame(step);
-            } else {
-              window.scrollTo(0, targetY);
-              currentScrollRaf = null;
-            }
-          }
-
-          currentScrollRaf = requestAnimationFrame(step);
-        }
-
-        // Cancel JS animation if user manually wheels/touches during scrolling
-        window.addEventListener('wheel', () => {
-          if (currentScrollRaf) {
-            cancelAnimationFrame(currentScrollRaf);
-            currentScrollRaf = null;
-          }
-        }, { passive: true });
-
-        window.addEventListener('touchmove', () => {
-          if (currentScrollRaf) {
-            cancelAnimationFrame(currentScrollRaf);
-            currentScrollRaf = null;
-          }
-        }, { passive: true });
-
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-          anchor.addEventListener('click', function (e) {
-            const targetId = this.getAttribute('href');
-            if (!targetId || targetId === '#') return;
-            const targetEl = document.querySelector(targetId);
-            if (targetEl) {
-              e.preventDefault();
-              const headerOffset = 88;
-              const elementPosition = targetEl.getBoundingClientRect().top;
-              const targetY = Math.max(0, elementPosition + window.pageYOffset - headerOffset);
-
-              smoothScrollTo(targetY);
-              history.pushState(null, null, targetId);
-            }
-          });
-        });
-      })();
-  </script>
+  <script src="./vendor/lenis/lenis.min.js"></script>
+  <script src="./vendor/gsap/gsap.min.js"></script>
+  <script src="./vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="./vendor/gsap/DrawSVGPlugin.min.js"></script>
+  <script src="./vendor/gsap/MotionPathPlugin.min.js"></script>
+  <script src="./vendor/gsap/MorphSVGPlugin.min.js"></script>
+  <script src="./vendor/gsap/SplitText.min.js"></script>
+  <script src="./vendor/gsap/ScrambleTextPlugin.min.js"></script>
+  <script src="./vendor/gsap/TextPlugin.min.js"></script>
+  <script src="./vendor/gsap/Observer.min.js"></script>
+  <script src="./vendor/gsap/CustomEase.min.js"></script>
+  <script src="./animations.js"></script>
 </body>
 
 </html>

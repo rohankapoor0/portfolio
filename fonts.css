@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Aeonik Light / Aeonik Pro Light — Typography Configuration
+   ========================================================================== */
+
+@font-face {
+  font-family: "Aeonik Light";
+  src:
+    url("./fonts/AeonikLight-Regular.woff2") format("woff2"),
+    url("./fonts/AeonikLight-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Light";
+  src:
+    url("./fonts/AeonikLight-Bold.woff2") format("woff2"),
+    url("./fonts/AeonikLight-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Pro Light";
+  src: url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.eot");
+  src: url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.eot?#iefix") format("embedded-opentype"),
+       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.woff") format("woff"),
+       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.ttf") format("truetype"),
+       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.svg#Aeonik Pro Light") format("svg");
+  font-display: swap;
+}
+
+:root {
+  --font-primary: "Aeonik Light", "Aeonik Pro Light";
+}
+
+html,
+body {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Use Aeonik Light / Aeonik Pro Light in bold throughout all text elements */
+body,
+h1, h2, h3, h4, h5, h6,
+p, a, button, input, textarea, label, span:not(.material-symbols-outlined), li, div, strong {
+  font-family: var(--font-primary) !important;
+  font-weight: 700 !important;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined" !important;
+  font-weight: 400 !important;
+}
+
+.font-mono {
+  font-family: "Aeonik Light", "Aeonik Pro Light";
+  font-variant-numeric: tabular-nums;
+}
