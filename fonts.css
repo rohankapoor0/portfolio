@@ -5,7 +5,7 @@
 @font-face {
   font-family: "Aeonik Light";
   src: url("./fonts/AeonikProLight.woff2") format("woff2");
-  font-weight: 100 900;
+  font-weight: 400;
   font-style: normal;
   font-display: block;
 }
@@ -13,7 +13,7 @@
 @font-face {
   font-family: "Aeonik Pro Light";
   src: url("./fonts/AeonikProLight.woff2") format("woff2");
-  font-weight: 100 900;
+  font-weight: 400;
   font-style: normal;
   font-display: block;
 }
@@ -38,6 +38,7 @@ h1, h2, h3, h4, h5, h6,
 p, a, button, input, textarea, label, span:not(.material-symbols-outlined), li, div, strong {
   font-family: var(--font-primary) !important;
   font-weight: 700 !important;
+  font-synthesis: weight;
 }
 
 .material-symbols-outlined {
