@@ -4,33 +4,18 @@
 
 @font-face {
   font-family: "Aeonik Light";
-  src:
-    url("./fonts/AeonikLight-Regular.woff2") format("woff2"),
-    url("./fonts/AeonikLight-Regular.woff") format("woff");
-  font-weight: 400;
+  src: url("./fonts/AeonikProLight.woff2") format("woff2");
+  font-weight: 100 900;
   font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Aeonik Light";
-  src:
-    url("./fonts/AeonikLight-Bold.woff2") format("woff2"),
-    url("./fonts/AeonikLight-Bold.woff") format("woff");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 @font-face {
   font-family: "Aeonik Pro Light";
-  src: url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.eot");
-  src: url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.eot?#iefix") format("embedded-opentype"),
-       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.woff2") format("woff2"),
-       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.woff") format("woff"),
-       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.ttf") format("truetype"),
-       url("https://db.onlinewebfonts.com/t/c6da2799f8877386e9a261e8744b2885.svg#Aeonik Pro Light") format("svg");
-  font-display: swap;
+  src: url("./fonts/AeonikProLight.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
 }
 
 :root {
