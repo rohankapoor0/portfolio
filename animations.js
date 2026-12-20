@@ -96,6 +96,7 @@
   let navIndicator = null;
   let lockedNavId = null;
   let lockTimer = null;
+  let currentActiveNavId = null;
 
   if (navContainer) {
     navContainer.style.position = "relative";
@@ -108,7 +109,8 @@
     if (!navIndicator || !navContainer) return;
     if (!activeLink) {
       if (typeof window.gsap !== "undefined") {
-        window.gsap.to(navIndicator, { opacity: 0, duration: 0.25, overwrite: "auto" });
+        window.gsap.killTweensOf(navIndicator);
+        window.gsap.to(navIndicator, { opacity: 0, duration: 0.25 });
       } else {
         navIndicator.style.opacity = "0";
       }
@@ -119,13 +121,13 @@
     const x = linkRect.left - navRect.left;
     const width = linkRect.width;
     if (typeof window.gsap !== "undefined") {
+      window.gsap.killTweensOf(navIndicator);
       window.gsap.to(navIndicator, {
         x,
         width,
         opacity: 1,
-        duration: 0.4,
+        duration: 0.35,
         ease: "power3.out",
-        overwrite: "auto",
       });
     } else {
       navIndicator.style.transform = `translateX(${x}px)`;
@@ -134,7 +136,9 @@
     }
   };
 
-  const setActiveNavGlobal = (id) => {
+  const setActiveNavGlobal = (id, force = false) => {
+    if (!force && id === currentActiveNavId) return;
+    currentActiveNavId = id || null;
     let activeLink = null;
     navLinks.forEach((l) => {
       const match = Boolean(id) && l.dataset.path === id;
