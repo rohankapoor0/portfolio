@@ -91,7 +91,58 @@
      ------------------------------------------------------------------------ */
   const HEADER_OFFSET = 88;
   const header = document.querySelector("header");
+  const navContainer = document.querySelector("header nav");
   const navLinks = Array.from(document.querySelectorAll("header nav a[href^='#']"));
+  let navIndicator = null;
+  let lockedNavId = null;
+  let lockTimer = null;
+
+  if (navContainer) {
+    navContainer.style.position = "relative";
+    navIndicator = document.createElement("span");
+    navIndicator.className = "nav-sliding-indicator";
+    navContainer.appendChild(navIndicator);
+  }
+
+  const moveNavIndicator = (activeLink) => {
+    if (!navIndicator || !navContainer) return;
+    if (!activeLink) {
+      if (typeof window.gsap !== "undefined") {
+        window.gsap.to(navIndicator, { opacity: 0, duration: 0.25, overwrite: "auto" });
+      } else {
+        navIndicator.style.opacity = "0";
+      }
+      return;
+    }
+    const navRect = navContainer.getBoundingClientRect();
+    const linkRect = activeLink.getBoundingClientRect();
+    const x = linkRect.left - navRect.left;
+    const width = linkRect.width;
+    if (typeof window.gsap !== "undefined") {
+      window.gsap.to(navIndicator, {
+        x,
+        width,
+        opacity: 1,
+        duration: 0.4,
+        ease: "power3.out",
+        overwrite: "auto",
+      });
+    } else {
+      navIndicator.style.transform = `translateX(${x}px)`;
+      navIndicator.style.width = `${width}px`;
+      navIndicator.style.opacity = "1";
+    }
+  };
+
+  const setActiveNavGlobal = (id) => {
+    let activeLink = null;
+    navLinks.forEach((l) => {
+      const match = Boolean(id) && l.dataset.path === id;
+      l.classList.toggle("is-active", match);
+      if (match) activeLink = l;
+    });
+    moveNavIndicator(activeLink);
+  };
 
   if (header) {
     header.classList.add("site-header");
@@ -128,14 +179,22 @@
 
       e.preventDefault();
       const clickedNav = navLinks.find((l) => l.getAttribute("href") === targetId);
-      if (clickedNav) {
-        navLinks.forEach((l) => l.classList.remove("is-active"));
-        clickedNav.classList.add("is-active");
+      if (clickedNav && clickedNav.dataset.path) {
+        lockedNavId = clickedNav.dataset.path;
+        if (lockTimer) clearTimeout(lockTimer);
+        lockTimer = setTimeout(() => {
+          lockedNavId = null;
+        }, 1400);
+        setActiveNavGlobal(lockedNavId);
       }
       if (lenis && !prefersReducedMotion) {
         lenis.scrollTo(targetEl, {
           offset: -HEADER_OFFSET,
           duration: 1.15,
+          onComplete: () => {
+            lockedNavId = null;
+            if (lockTimer) clearTimeout(lockTimer);
+          },
         });
       } else {
         const y = targetEl.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET;
@@ -143,6 +202,7 @@
           top: Math.max(0, y),
           behavior: prefersReducedMotion ? "auto" : "smooth",
         });
+        lockedNavId = null;
       }
 
       if (history.pushState) {
@@ -213,18 +273,16 @@
         "extracurriculars",
         "contact",
       ];
-      const setActiveNav = (id) => {
-        navLinks.forEach((l) => {
-          l.classList.toggle("is-active", l.dataset.path === id);
-        });
-      };
-
       const updateActiveNavOnScroll = () => {
+        if (lockedNavId) {
+          setActiveNavGlobal(lockedNavId);
+          return;
+        }
         const atBottom =
           window.innerHeight + window.scrollY >=
           document.documentElement.scrollHeight - 24;
         if (atBottom) {
-          setActiveNav("contact");
+          setActiveNavGlobal("contact");
           return;
         }
 
@@ -237,7 +295,7 @@
             currentId = id;
           }
         }
-        setActiveNav(currentId);
+        setActiveNavGlobal(currentId);
       };
 
       updateActiveNavOnScroll();
@@ -246,6 +304,10 @@
       } else {
         window.addEventListener("scroll", updateActiveNavOnScroll, { passive: true });
       }
+      window.addEventListener("resize", () => {
+        const current = navLinks.find((l) => l.classList.contains("is-active"));
+        moveNavIndicator(current || null);
+      });
 
       /* --- C. Hero Section Sequence (SplitText + ScrambleText + KPI DrawSVG) --- */
       const heroSection = document.querySelector("main section");
