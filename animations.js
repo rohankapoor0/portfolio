@@ -202,9 +202,10 @@
       const trackedSections = [
         "experience",
         "projects",
+        "hackathons",
         "stack-architecture",
         "research-honors",
-        "credentials",
+        "extracurriculars",
         "contact",
       ];
       trackedSections.forEach((id) => {
