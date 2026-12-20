@@ -442,7 +442,7 @@
 
       /* --- D. Section Headers Reveal (with SplitText) --- */
       const sectionHeaders = document.querySelectorAll(
-        "#experience > div:first-child, #projects > div:first-child, #stack-architecture > div:first-child, #research-honors .lg\\:col-span-7 > div:first-child, #credentials > div:first-child"
+        "#experience > div:first-child, #projects > div:first-child, #hackathons > div:first-child, #stack-architecture > div:first-child, #research-honors .lg\\:col-span-7 > div:first-child, #credentials > div:first-child, #extracurriculars > div:first-child"
       );
       sectionHeaders.forEach((head) => {
         const heading = head.querySelector("h2");
@@ -628,6 +628,24 @@
         });
       }
 
+      /* --- F2. Hackathons Cards --- */
+      const hackCards = document.querySelectorAll("#hackathons .hack-card");
+      if (hackCards.length) {
+        gsap.from(hackCards, {
+          y: 26,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.1,
+          ease: editorialEase,
+          clearProps: "transform,opacity",
+          scrollTrigger: {
+            trigger: "#hackathons",
+            start: "top 85%",
+            once: true,
+          },
+        });
+      }
+
       /* --- G. Stack & Architecture Columns --- */
       if (stackColumns.length) {
         gsap.from(stackColumns, {
@@ -679,6 +697,41 @@
           scrollTrigger: {
             trigger: "#credentials",
             start: "top 84%",
+            once: true,
+          },
+        });
+      }
+
+      /* --- H2. Extra Curriculars Cards & Emphasized Numbers --- */
+      const ecCards = document.querySelectorAll("#extracurriculars .ec-card");
+      if (ecCards.length) {
+        gsap.from(ecCards, {
+          y: 24,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.12,
+          ease: editorialEase,
+          clearProps: "transform,opacity",
+          scrollTrigger: {
+            trigger: "#extracurriculars",
+            start: "top 85%",
+            once: true,
+          },
+        });
+      }
+
+      const ecStats = document.querySelectorAll("#extracurriculars .ec-stat");
+      if (ecStats.length) {
+        gsap.from(ecStats, {
+          y: 12,
+          opacity: 0,
+          duration: 0.55,
+          stagger: 0.08,
+          ease: snapEase,
+          clearProps: "transform,opacity",
+          scrollTrigger: {
+            trigger: "#extracurriculars",
+            start: "top 82%",
             once: true,
           },
         });
