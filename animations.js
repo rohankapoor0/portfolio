@@ -127,6 +127,11 @@
       if (!targetEl) return;
 
       e.preventDefault();
+      const clickedNav = navLinks.find((l) => l.getAttribute("href") === targetId);
+      if (clickedNav) {
+        navLinks.forEach((l) => l.classList.remove("is-active"));
+        clickedNav.classList.add("is-active");
+      }
       if (lenis && !prefersReducedMotion) {
         lenis.scrollTo(targetEl, {
           offset: -HEADER_OFFSET,
@@ -208,20 +213,25 @@
         "extracurriculars",
         "contact",
       ];
-      trackedSections.forEach((id) => {
+      const setActiveNav = (id) => {
+        navLinks.forEach((l) => {
+          l.classList.toggle("is-active", l.dataset.path === id);
+        });
+      };
+
+      trackedSections.forEach((id, idx) => {
         const sectionEl = document.getElementById(id);
         const navLink = document.querySelector(`header nav a[data-path="${id}"]`);
         if (!sectionEl || !navLink) return;
 
         ScrollTrigger.create({
           trigger: sectionEl,
-          start: "top 45%",
-          end: "bottom 45%",
-          onToggle: (self) => {
-            if (self.isActive) {
-              navLinks.forEach((l) => l.classList.remove("is-active"));
-              navLink.classList.add("is-active");
-            }
+          start: "top 180px",
+          end: "bottom 180px",
+          onEnter: () => setActiveNav(id),
+          onEnterBack: () => setActiveNav(id),
+          onLeaveBack: () => {
+            if (idx === 0) navLinks.forEach((l) => l.classList.remove("is-active"));
           },
         });
       });
