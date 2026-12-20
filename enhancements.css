@@ -22,6 +22,10 @@
   padding-block: 4px;
 }
 
+.nav-link-enhanced:focus:not(:focus-visible) {
+  outline: none;
+}
+
 .nav-link-enhanced::after {
   content: "";
   position: absolute;
@@ -31,18 +35,29 @@
   height: 1.5px;
   background-color: currentColor;
   transform: scaleX(0);
-  transform-origin: right center;
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: center center;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0.4;
 }
 
-.nav-link-enhanced:hover::after,
-.nav-link-enhanced.is-active::after {
+.nav-link-enhanced:hover::after {
   transform: scaleX(1);
-  transform-origin: left center;
 }
 
 .nav-link-enhanced.is-active {
-  color: #000000 !important;
+  color: #4f46e5 !important;
+}
+
+.nav-sliding-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background-color: #4f46e5;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, width, opacity;
 }
 
 /* Header scroll elevation */
