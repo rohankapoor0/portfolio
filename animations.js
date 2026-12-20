@@ -203,7 +203,7 @@
         });
       }
 
-      /* --- B. Active Nav Link Tracking --- */
+      /* --- B. Active Nav Link Tracking (Live Viewport Position) --- */
       const trackedSections = [
         "experience",
         "projects",
@@ -219,22 +219,33 @@
         });
       };
 
-      trackedSections.forEach((id, idx) => {
-        const sectionEl = document.getElementById(id);
-        const navLink = document.querySelector(`header nav a[data-path="${id}"]`);
-        if (!sectionEl || !navLink) return;
+      const updateActiveNavOnScroll = () => {
+        const atBottom =
+          window.innerHeight + window.scrollY >=
+          document.documentElement.scrollHeight - 24;
+        if (atBottom) {
+          setActiveNav("contact");
+          return;
+        }
 
-        ScrollTrigger.create({
-          trigger: sectionEl,
-          start: "top 180px",
-          end: "bottom 180px",
-          onEnter: () => setActiveNav(id),
-          onEnterBack: () => setActiveNav(id),
-          onLeaveBack: () => {
-            if (idx === 0) navLinks.forEach((l) => l.classList.remove("is-active"));
-          },
-        });
-      });
+        let currentId = null;
+        for (const id of trackedSections) {
+          const el = document.getElementById(id);
+          if (!el) continue;
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 180) {
+            currentId = id;
+          }
+        }
+        setActiveNav(currentId);
+      };
+
+      updateActiveNavOnScroll();
+      if (lenis) {
+        lenis.on("scroll", updateActiveNavOnScroll);
+      } else {
+        window.addEventListener("scroll", updateActiveNavOnScroll, { passive: true });
+      }
 
       /* --- C. Hero Section Sequence (SplitText + ScrambleText + KPI DrawSVG) --- */
       const heroSection = document.querySelector("main section");
