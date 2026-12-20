@@ -45,7 +45,7 @@
 }
 
 .nav-link-enhanced.is-active {
-  color: #4f46e5 !important;
+  color: #000000 !important;
 }
 
 .nav-sliding-indicator {
@@ -53,7 +53,7 @@
   bottom: 0;
   left: 0;
   height: 2px;
-  background-color: #4f46e5;
+  background-color: #000000;
   border-radius: 9999px;
   pointer-events: none;
   opacity: 0;

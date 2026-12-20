@@ -295,7 +295,7 @@
           const el = document.getElementById(id);
           if (!el) continue;
           const rect = el.getBoundingClientRect();
-          if (rect.top <= 180) {
+          if (rect.top <= 240) {
             currentId = id;
           }
         }
